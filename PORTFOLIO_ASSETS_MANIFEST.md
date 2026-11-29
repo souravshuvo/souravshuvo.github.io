@@ -8,44 +8,44 @@
 
 ## 🏆 সম্পন্ন হওয়া প্রিমিয়াম গেমসমূহ (৫৮টি)
 
-### ১. [Twin-Tower-Drop](file:///D:/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/)
-* **কোড ভেরিফিকেশন**: Flutter 3D Skyline slice mechanics, bridge formation, win condition
-* **স্ক্রিনশটস**: ৮টি প্রিমিয়াম 3D অ্যাকশন শট (1080×1920)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন ও 1024×500 ফিচার ব্যানার
+### ১. Twin-Tower-Drop (com.childhood.twintowerdrop, Branch: Twin-Tower-Drop)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/screenshots/) (৮টি আল্ট্রা ৩ডি টাইটেনিয়াম পপ-আউট কার্ড: STACK TWO TOWERS. LINK THE SKYLINE!, DROP WITH PRECISION. BUILD HIGHER & FASTER!, CONNECT BOTH SIDES. IGNITE BRIDGE COMBOS!, 60+ HANDCRAFTED SKYLINE CHAPTERS!, UNLOCK DRONES, CRANES & FINISHES!, REBUILD DISTRICTS. CLAIM DAILY MISSIONS!, SPIN THE WHEEL. OPEN CHEST PRIZES!, CUSTOM AUDIO & ZERO INTERNET PLAY!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/raw_captures/) (৮টি সম্পূর্ণ-স্ক্রিন লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: হোম, রিওয়ার্ডস হুইল, ওয়ার্কশপ, জার্নি ম্যাপ, স্কাইলাইন মিশনস, গেমপ্লে স্ট্যাকিং, ব্রিজ কম্বো ও সেটিংস)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `3e7d5a55db35c35ad2e7fe4220387feb448470350e3b980d3fd787e23cf9aa31`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `d550e296e6377081b75ca91fa4979428e022598a1c08b952f076c9c79c2c11d2`)
 * **ভিডিও ট্রেইলার**:
-  - [twintower_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/videos/twintower_trailer_portrait_9x16.mp4) (4.6 Mbps, 1080p)
-  - [twintower_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/videos/twintower_trailer_landscape_16x9.mp4) (5.2 Mbps, 1080p)
+  - [twintower_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/videos/twintower_trailer_portrait_9x16.mp4) (4.6 Mbps, 1080p)
+  - [twintower_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Twin-Tower-Drop/videos/twintower_trailer_landscape_16x9.mp4) (5.2 Mbps, 1080p)
 
 ---
 
-### ২. [Amaze-Roll](file:///D:/souravshuvo.github.io/game_store_assets/Amaze-Roll/)
-* **কোড ভেরিফিকেশন**: 3D Maze Paint roller mechanics, level color themes
-* **স্ক্রিনশটস**: ৮টি আল্ট্রা-রিচ গেমপ্লে শট (1080×1920)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন ও 1024×500 ফিচার ব্যানার
+### ২. Amaze-Roll (com.childhood.amazeroll, Branch: amazeroll)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Amaze-Roll/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: SWIPE TO ROLL. PAINT EVERY TILE!, SPLASH BRIGHT NEON PATHS!, COVER EVERY SQUARE & WIN!, FIND THE CLEVER WINNING ROUTE!, UNLOCK GLOSSY BALLS & COLORS!, STYLE YOUR MAZE YOUR OWN WAY!, STUCK? USE A FREE SMART HINT!, OFFLINE PUZZLES. PLAY ANYWHERE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Amaze-Roll/raw_captures/) (৯টি সম্পূর্ণ-স্ক্রিন লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: স্প্ল্যাশ, লেভেল ১, মিড পেইন্ট, ভিক্টরি, সেটিংস লেভেল সিলেক্টর, লেভেল ৮, স্কিন ও পেইন্ট শপ, নিওন স্কিন ও স্মার্ট হিন্ট)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `bfcb8b463ebdbf0d629100b6952a48a42572a5753edf3a66770dd6cfe316ecf3`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `de14b38e955998585af4ff52d64b16d615b4e04674b78262235deedee1ebe12c`)
 * **ভিডিও ট্রেইলার**:
-  - [amazeroll_trailer_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Amaze-Roll/videos/amazeroll_trailer_16x9.mp4) (Full HD)
+  - [amazeroll_trailer_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Amaze-Roll/videos/amazeroll_trailer_16x9.mp4) (Full HD)
 
 ---
 
-### ৩. [Bike-Traffic-Racer](file:///D:/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/) (LaneBlitz)
+### ৩. [Bike-Traffic-Racer](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/) (LaneBlitz, Branch: `laneblitz`)
 * **কোড ভেরিফিকেশন**: First-person 3D cockpit motorcycle traffic simulation, 4 campaign environments, garage tuning
-* **স্ক্রিনশটস**: ৮টি হাইপারক্যাজুয়াল অ্যাকশন স্ক্রিনশট (1080×1920)
-* **র কালেকশন**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/raw_captures/) (৮টি 1920×1080 ফুল-এইচডি রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: FULL THROTTLE HIGHWAY RUSH!, DODGE TRAFFIC. CHAIN NEAR MISSES!, POP WHEELIES. BEAT THE CLOCK!, RACE UNDER MIDNIGHT LIGHTS!, UNLOCK BIKES & TUNE EVERY SPEC!, CONQUER MISSIONS WORLDWIDE!, CAREER, ENDLESS & TIME TRIAL!, COMPLETE GOALS. EARN GOLD KEYS!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/raw_captures/) (৯টি লাইভ Motorola Edge 50 ল্যান্ডস্কেপ ফ্রেম `2712×1220`: শোরুম হাব, গ্যারেজ টিউনিং, মিশন ম্যাপ, ডেইলি কোয়েস্ট, গেম মোডস, সিটি হাইওয়ে, কোস্টাল সানসেট, ডেজার্ট রানওয়ে, নিওন মিডনাইট)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [bike_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/videos/bike_trailer_landscape_16x9.mp4) (1080p, অরিজিনাল বাইক সাউন্ড ও এসএফএক্স)
-  - [bike_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/videos/bike_trailer_portrait_9x16.mp4) (1080p, ভার্টিক্যাল ট্রেইলার)
+  - [bike_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/videos/bike_trailer_landscape_16x9.mp4) (1080p, অরিজিনাল বাইক সাউন্ড ও এসএফএক্স)
+  - [bike_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/videos/bike_trailer_portrait_9x16.mp4) (1080p, ভার্টিক্যাল ট্রেইলার)
 
 ---
 
-### ৪. [Swirl-Studio-Ice-Cream](file:///D:/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/)
+### ৪. [Swirl-Studio-Ice-Cream](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/) (`com.childhood.gamestarter`, Branch: `gamestarter` / `main`)
 * **কোড ভেরিফিকেশন**: 8-Phase Soft-serve craft simulation (Order -> Pick -> Chopping ASMR -> Blending -> Pouring Swirl -> Decorating Toppings -> Customer Reaction -> 3-Star Victory)
-* **স্ক্রিনশটস**: ৮টি আল্ট্রা-ভাইব্রেন্ট প্যাস্টেল স্ক্রিনশট (1080×1920)
-* **র কালেকশন**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/raw_captures/) (৮টি 1080×1920 র গেমপ্লে রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: SWIRL CREAMY FLAVORS SMOOTH!, TAKE ORDERS & SERVE WITH FLAIR!, PICK & PREP REAL FLAVORS!, SLICE, CHOP & WHIP TO PERFECTION!, CROWN CONES WITH SWEET TOPPINGS!, EARN COINS & 3-STAR REVIEWS!, UNLOCK 100 SWIRL CHALLENGES!, UNLOCK CONES, BOWLS & DECOR!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/raw_captures/) (৯টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: অর্ডার হোম, ইনগ্রেডিয়েন্ট পিক, চপিং বোর্ড, ব্লেন্ডার ভর্টেক্স, পোরিং সুইর্ল, টপিংস ডেকোরেট, ৮৯% ম্যাচ ভিক্টরি, ১০০ লেভেল ম্যাপ, সুইর্ল শপ)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [swirl_studio_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/videos/swirl_studio_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল সফট-সার্ভ পোরিং সাউন্ড ও মিউজিক)
-  - [swirl_studio_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/videos/swirl_studio_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [swirl_studio_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/videos/swirl_studio_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল সফট-সার্ভ পোরিং সাউন্ড ও মিউজিক)
+  - [swirl_studio_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/videos/swirl_studio_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
@@ -71,72 +71,72 @@
 
 ---
 
-### ৭. [Dog-Escape-Run](file:///D:/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/) (Dog Escape: Sneak Past Guards)
+### ৭. [Dog-Escape-Run](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/) (Dog Escape: Sneak Past Guards, Branch: `dogescape`)
 * **কোড ভেরিফিকেশন**: 2.5D stealth obstacle pathing, guard patrol vision cone algorithms, floor switches & laser gate barriers, crate push mechanics, hedge maze minigame, wardrobe skin selector
-* **স্ক্রিনশটস**: ৮টি হাইপারক্যাজুয়াল স্টেলথ অ্যাকশন স্ক্রিনশট (1080×1920)
-* **র কালেকশন**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: SNEAK PAST GUARDS. MAKE YOUR ESCAPE!, SMASH CRATES. CLEAR THE PATH!, UNLOCK GATES & RESCUE FRIENDS!, TIME EVERY STEP. DODGE LASER TRAPS!, OUTSMART PRO GUARD PATROLS!, UNLOCK SKINS & CUSTOM TRAILS!, COLLECT STARS IN BONUS HEDGE MAZES!, EARN COINS. PLAY 100% OFFLINE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/raw_captures/) (৯টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: লেভেল ৯ পার্পল বক্স হলওয়ে, লেভেল ১ লিভিং রুম, কার্ডবোর্ড অ্যাভালাঞ্চ, পাপ রেসকিউ ও সুইচ, লেজার ভল্ট, পেন্টহাউজ গন্টলেট, গুড জব ভিক্টরি, স্কিনস ও ট্রেইল ওয়ার্ডরোব, বোনাস হেজ মেজ)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 791AC07B...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [dog_escape_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/videos/dog_escape_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল বিজিএম ও অ্যালার্ট এসএফএক্স)
-  - [dog_escape_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/videos/dog_escape_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [dog_escape_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/videos/dog_escape_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল বিজিএম ও অ্যালার্ট এসএফএক্স)
+  - [dog_escape_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dog-Escape-Run/videos/dog_escape_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
-### ৮. [Sholo-Guti-16-Beads](file:///D:/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/) (Sholo Guti: 16 Beads Strategy)
+### ৮. [Sholo-Guti-16-Beads](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/) (Sholo Guti: 16 Beads Strategy, Branch: `breed_16`)
 * **কোড ভেরিফিকেশন**: 37-node sacred geometry grid engine, multi-hop jump capture rules, AI minimax heuristics (Easy, Balanced, Sharp), Riverside Campaign Journey, Bead Material crafting
-* **স্ক্রিনশটস**: ৮টি আল্ট্রা-শার্প ট্র্যাডিশনাল স্ট্র্যাটেজি স্ক্রিনশট (1080×1920)
-* **র কালেকশন**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: OUTSMART THE AI. CAPTURE ALL 16 BEADS!, CHAIN MULTI-HOPS. PASS & PLAY DUELS!, SAIL THE RIVERS. CONQUER GUARDIANS!, MASTER TACTICS. CHAIN CAPTURE TRAPS!, CRAFT ARTISAN BOARDS & STONES!, BOT DUELS, PUZZLES & BLUETOOTH PLAY!, TRACK WINS & SHARPEN YOUR RANK!, CLASSIC RULES. PLAY ANYWHERE OFFLINE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/raw_captures/) (৮টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: ক্লাবহাউজ হোম, ব্যালেন্সড বট ম্যাচ ও লিগ্যাল মুভ রিং, ২-প্লেয়ার ডুয়েল, রিভার জার্নি ক্যাম্পেইন, ক্যাপচার টিউটোরিয়াল, কমপ্লিট ৩৭-নোড বোর্ড, প্লেয়ার প্রোফাইল, রুলস গাইড)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: D211C94C...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [sholo_guti_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/videos/sholo_guti_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল রিভার ডাস্ক অ্যাম্বিয়েন্স ও গেম এসএফএক্স)
-  - [sholo_guti_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/videos/sholo_guti_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [sholo_guti_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/videos/sholo_guti_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল রিভার ডাস্ক অ্যাম্বিয়েন্স ও গেম এসএফএক্স)
+  - [sholo_guti_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sholo-Guti-16-Beads/videos/sholo_guti_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
-### ৯. [Save-the-King-Match3](file:///D:/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/) (Save the King: Match 3 Puzzle)
+### ৯. [Save-the-King-Match3](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/) (`com.childhood.savetheking`, Branch: `save_the_king`)
 * **কোড ভেরিফিকেশন**: Adjacent-swap match-3 engine, royal gate lift mechanics, 3x3 blast boosters & radar hint solvers, 120 deterministic campaign rescues across 12 chapters, daily royal orders
-* **স্ক্রিনশটস**: ৮টি আল্ট্রা-রিচ রয়্যাল ম্যাচ-৩ অ্যাকশন স্ক্রিনশট (1080×1920)
-* **র কালেকশন**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: MATCH JEWELS. SAVE THE KING!, UNLEASH BLASTS. CRUSH BOSS GATES!, BATTLE GUARDS & ESCAPE HAZARDS!, CHOOSE YOUR CHAPTER & GUARDIAN DUEL!, EXPLORE 120 PUZZLE RESCUES!, EQUIP BOOSTERS & PASSIVE RELICS!, CLAIM STREAKS & TREASURE CHESTS!, COMPLETE ORDERS. PLAY 100% OFFLINE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/raw_captures/) (৯টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: সানলিট কিংডম হাব, লেভেল ৫ রাডার হিন্ট, ৩×৩ ব্লাস্ট কম্বো, প্র্যাকটিস টিউটোরিয়াল, ডেইলি ট্রেজারি, রয়্যাল ওয়ার্কশপ শপ, এক্সপেডিশন অ্যাটলাস, ডেইলি অর্ডার্স, লেভেল ৩ আইস গেট রেসকিউ)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 41632A86...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [save_the_king_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/videos/save_the_king_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল টাউন থিম ও ম্যাচ-৩ এসএফএক্স)
-  - [save_the_king_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/videos/save_the_king_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [save_the_king_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/videos/save_the_king_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল টাউন থিম ও ম্যাচ-৩ এসএফএক্স)
+  - [save_the_king_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Save-the-King-Match3/videos/save_the_king_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
-### 10. Emoji-Merge-Link (com.childhood.emoji, Branch: emoji)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: পাজল বোর্ড, লাইন কানেকশন, স্পেশাল চ্যালেঞ্জ, লেভেল কমপ্লিট, রোডম্যাপ, শপ কাস্টমাইজেশন, মার্জ এরিনা ও লাকি হুইল)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+### ১০. [Emoji-Merge-Link](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/) (`com.childhood.emoji`, Branch: `emoji`)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: DRAW LINKS. PAIR CLEVER EMOJIS!, SOLVE CLEVER ASSOCIATION PUZZLES!, COMBINE PAIRINGS IN THE MERGE ARENA!, STYLE YOUR BOARD & LINE TRAILS!, THINK FAST & CHAIN MULTI-LINKS!, UNLOCK THEMES WITH EARNED STARS!, CLIMB THE SAGA & TRACK MILESTONES!, CLAIM STARS & PLAY ANYWHERE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/raw_captures/) (৮টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: লেভেল ২ ম্যাচ লিংক, ভিক্টরি সেলিব্রেশন, ৪-পেয়ার লেভেল ৪, পিঙ্ক ব্লুম লেভেল ৬, মার্জ এরিনা মোড, ওয়ালপেপার ও পেন শপ, সাগা রোডম্যাপ, কসমিক ব্লু লেভেল ৮)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 3572983B...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [emoji_link_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/videos/emoji_link_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও পেয়ার ম্যাচিং এসএফএক্স)
-  - [emoji_link_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/videos/emoji_link_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [emoji_link_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/videos/emoji_link_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও পেয়ার ম্যাচিং এসএফএক্স)
+  - [emoji_link_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/videos/emoji_link_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
-### 11. Helix-Jump-Spiral (com.childhood.helix, Branch: helix)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: ৩ডি হেলিক্স টাওয়ার, বাউন্সিং ডিসেন্ট, মেগা ফিভার ড্রপ, লেভেল ভিক্টরি, স্কিন শপ, লিগ ক্লাইম্ব, রিভাইভ কাউন্টডাউন ও এক্সপার্ট টাওয়ার হ্যাজার্ড)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+### ১১. [Helix-Jump-Spiral](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/) (`com.childhood.helix`, Branch: `helix`)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: SPIN THE TOWER. SMASH THE PLATFORMS!, CHAIN FREEFALLS. SHATTER WHOLE FLOORS!, DODGE RED TRAPS. MASTER EVERY LEVEL!, ONE-THUMB SWIPE ARCADE REFLEXES!, UNLOCK COOL ORBS & WILD SHAPES!, COLLECT EPIC SMASH EFFECTS!, CLIMB FROM BRONZE TO TOP LEAGUE!, PURE REFLEX. PLAY ANYWHERE OFFLINE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/raw_captures/) (৯টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: ৩ডি হেলিক্স মেনু, বেসিক ও এপিক স্কিন শপ, ব্রোঞ্জ লিগ লিডারবোর্ড, ৩টি ৩ডি স্পাইরাল ড্রপ অ্যাকশন, পজ মেনু, সেটিংস ডায়ালগ)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 75FD13CC...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [helix_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/videos/helix_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও বাউন্স/স্ম্যাশ এসএফএক্স)
-  - [helix_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/videos/helix_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [helix_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/videos/helix_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও বাউন্স/স্ম্যাশ এসএফএক্স)
+  - [helix_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/videos/helix_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
-### 12. Knife-Hit-Master (com.childhood.knife, Branch: knife)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: ASMR স্লাইস স্টার্ট, চপ অ্যাকশন, গোল্ড ফিভার, লেভেল ভিক্টরি, নাইফ ও ব্লেড শপ, উইন প্রাইজ চেস্টস, ডেইলি শেফ মিশন ও এক্সপার্ট হ্যাজার্ড বেল্ট)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+### ১২. [Knife-Hit-Master](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/) (`com.childhood.slicewave`, Branch: `knife`)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `1080×1920`: TAP & HOLD. CHOP LIKE A CHEF!, IGNITE GOLD FEVER. MULTIPLY REWARDS!, CLEAR 100 LEVELS. EARN CHEF HATS!, FAST REFLEX KITCHEN ARCADE!, UNLOCK CLEAVERS, KATANAS & GRATERS!, SLICE AVOCADOS, WATERMELONS & GOLD!, COMPLETE MISSIONS. WIN PRIZE CHESTS!, ZERO WI-FI NEEDED. PURE ASMR SATISFACTION!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/raw_captures/) (৮টি লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: কিচেন স্টার্ট হাব, নাইফ শপ, ডেইলি শেফ মিশনস, সেটিংস, লাইভ ASMR চপিং, গোল্ড ফিভার কম্বো, পজ মেনু, লেভেল কমপ্লিট কলড্রন)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: E0B475CC...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [knife_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/videos/knife_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও ক্রিস্প ASMR চপ এসএফএক্স)
-  - [knife_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/videos/knife_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
+  - [knife_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/videos/knife_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও ক্রিস্প ASMR চপ এসএফএক্স)
+  - [knife_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Knife-Hit-Master/videos/knife_trailer_landscape_16x9.mp4) (1080p ল্যান্ডস্কেপ প্রোমো)
 
 ---
 
 ### 13. Sky-Putt-Mini-Golf (com.childhood.golf, Branch: golf)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: ক্লাবহাউজ কোর্স, এইমিং ট্র্যাজেক্টরি, বল ইন ফ্লাইট, টিউব স্লাইড ওয়ার্প, হোল-ইন-ওয়ান ভিক্টরি, গলফ ব্যাগ কালেকশন, ১০০ লেভেলস সাগা ম্যাপ ও এমারেল্ড গার্ডেন)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/screenshots/) (৮টি আল্ট্রা ৩ডি টাইটেনিয়াম-বেজেল পপ-আউট কার্ড `sky_putt_mini_golf_screenshot_01..08.png`: প্রিসিশন ডটেড এইমিং, বল-ইন-ফ্লাইট ও রাইভাল ম্যাচ, এমারেল্ড গার্ডেন ও উইন্ড হ্যাজার্ড, সিনিক ক্লাবহাউজ হাব, ১০০ লেভেল ১০-চ্যাপ্টার সাগা ম্যাপ, কাস্টম গলফ বল স্কিনস, টিউব বুস্ট ওয়্যার্প শর্টকাট ও ১০০% অফলাইন প্লে)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/raw_captures/) (৮টি লাইভ Motorola Edge 50 `1220×2712` ফুল-স্ক্রিন গেমপ্লে ও মেনু ক্যাপচার `All tests passed!`)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: BB49A8AD...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [golf_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/videos/golf_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল campaign_complete.wav ও পুট/হোল এসএফএক্স)
@@ -145,8 +145,8 @@
 ---
 
 ### 14. Speed-Runner-3D (com.childhood.run, Branch: run)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Speed-Runner-3D/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: রেডি স্টার্ট, স্প্রিন্ট রেস, স্পিনিং হ্যামারস, উইন্ডমিল টাইমিং, জিপলাইন গ্লাইড, ১ম স্থান ভিক্টরি পোডিয়াম, ১০০ ট্র্যাক রোডম্যাপ ও ডেইলি চ্যালেঞ্জেস)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Speed-Runner-3D/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Speed-Runner-3D/screenshots/) (৮টি আল্ট্রা ৩ডি টাইটেনিয়াম-বেজেল পপ-আউট কার্ড `speed_runner_3d_screenshot_01..08.png`: ওয়ান-টাচ স্প্রিন্ট রেস, সুইংগিং হ্যামার ডজ, শিল্ড ও গোস্ট উইন্ডমিল রাশ, জিপলাইন গ্লাইড, ১ম স্থান `VICTORY!` পোডিয়াম ট্রফি, ১০০ লেভেলস রোডম্যাপ, ৪০সে. টাইম ট্রায়াল চ্যালেঞ্জেস ও ১০০% অফলাইন প্লে)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Speed-Runner-3D/raw_captures/) (৮টি লাইভ Motorola Edge 50 `1220×2712` ফুল-স্ক্রিন গেমপ্লে ও ভিক্টরি ক্যাপচার `All tests passed!`)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 0DD3C56C...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [run_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Speed-Runner-3D/videos/run_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল complete.wav ও স্প্রিন্ট/হ্যামার এসএফএক্স)
@@ -155,8 +155,8 @@
 ---
 
 ### 15. Titan-Worm-Arcade (com.childhood.titanworm, Branch: titanworm)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: ব্ল্যাক মনস্টার হোম, ডেজার্ট সারফেস ব্রীচ, হেলিকপ্টার এয়ার স্ট্রাইক, ফায়ারবল ও রাশ মোড, সাবটেরেনিয়ান বারো টানেল, মিশন ভিক্টরি ও স্টারস, ক্যারাপেস/ফায়ারবল আপগ্রেডস ও ১০০ সেক্টর ক্যাম্পেইন ম্যাপ)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/raw_captures/) (৮টি 1920×1080 হাই-রেজ রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট 1080×1920 ল্যান্ডস্কেপ কার্ড `titan_worm_arcade_screenshot_01..08.png`: ডেজার্ট সারফেস ব্রীচ, হেলিকপ্টার এয়ার অ্যাটাক, ফায়ারবল ও রাশ মোড, সাবটেরেনিয়ান বারো টানেল, মিশন ভিক্টরি ও রিওয়ার্ড, ক্যারাপেস ও ফায়ারবল আপগ্রেডস, ১০০ সেক্টর ক্যাম্পেইন ম্যাপ ও অফলাইন ব্ল্যাক মনস্টার হোম)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/raw_captures/) (৮টি 2712×1220 Motorola Edge 50 ল্যান্ডস্কেপ লাইভ ডিভাইস ক্যাপচার)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 947C1D92...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [titanworm_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/videos/titanworm_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm_loop.wav ও ডেজার্ট ব্রীচ/এক্সপ্লোশন এসএফএক্স)
@@ -165,8 +165,8 @@
 ---
 
 ### 16. Wing-Rush-Glide (com.childhood.wing, Branch: wing)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Wing-Rush-Glide/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: হ্যাঙ্গার র‍্যাম্প ও প্লেন, স্লিংগশট টেনশন ড্র্যাগ, ক্যানিয়ন ও ব্লু রিভার গ্লাইড, সায়ান বুস্ট গেট স্পিড ওয়ার্প, রুইনস ও কয়েন রিংস, ইভলভড ৩ডি বাইপ্লেন ফ্লাইট, ১০০০মি. জোন ভিক্টরি ফ্লাইট রিপোর্ট ও হ্যাঙ্গার আপগ্রেডস শপ)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Wing-Rush-Glide/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Wing-Rush-Glide/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট 1080×1920 কার্ড `wing_rush_glide_screenshot_01..08.png`: হ্যাঙ্গার র‍্যাম্প বাইপ্লেন, স্লিংগশট লঞ্চ, ক্যানিয়ন ও ব্লু রিভার গ্লাইড, সায়ান বুস্ট রিংস, টোকিও রুইনস ও কয়েন কালেক্ট, ইভলভড বাইপ্লেন, জোন ফ্লাইট ভিক্টরি ও হ্যাঙ্গার চেস্ট রিওয়ার্ডস)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Wing-Rush-Glide/raw_captures/) (৮টি 1220×2712 Motorola Edge 50 লাইভ ডিভাইস ক্যাপচার)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: C75D351C...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [wing_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Wing-Rush-Glide/videos/wing_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল bgm.wav ও স্লিংগশট/বুস্ট এসএফএক্স)
@@ -175,8 +175,8 @@
 ---
 
 ### 17. Rivet-Block-Escape (com.childhood.escape, Branch: 1)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Rivet-Block-Escape/screenshots/) (৮টি পলিশড 1080×1920 কার্ড: ওয়ার্কশপ ফাউন্ড্রি হোম, লেভেল ১ ফার্স্ট ডেলিভারি, রুট পাথফাইন্ডিং হিন্ট, লেভেল বুক ১০০ পাজল রোডম্যাপ, স্টীল স্টপস ও নাম্বারড গেটস, ফ্রস্ট মিল আইস মেল্ট, ৩-স্টার অর্ডার শিপড ভিক্টরি ও গ্র্যান্ড ফাউন্ড্রি মাস্টার পাজল)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Rivet-Block-Escape/raw_captures/) (৮টি 1080×1920 রেন্ডার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Rivet-Block-Escape/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট 1080×1920 কার্ড `rivet_block_escape_screenshot_01..08.png`: লেভেল ১ ফার্স্ট ডেলিভারি, রুট পাথফাইন্ডিং হিন্ট, ১০০ লেভেল বুক রোডম্যাপ, স্টীল স্টপস ও নাম্বারড গেটস, ফ্রস্ট মিল আইস ক্রেটস, ৩-স্টার অর্ডার শিপড ভিক্টরি, লেভেল ১০০ গ্র্যান্ড ডিসপ্যাচ ও অফলাইন ওয়ার্কশপ হোম)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Rivet-Block-Escape/raw_captures/) (৮টি 1220×2712 Motorola Edge 50 লাইভ ডিভাইস ক্যাপচার)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 0B12F3B0...) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [rivet_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Rivet-Block-Escape/videos/rivet_trailer_portrait_9x16.mp4) (1080p, অরিজিনাল slide/exit/clear এসএফএক্স সাউন্ডট্র্যাক)
@@ -185,8 +185,8 @@
 ---
 
 ### 18. Pedal-Post-Rush (com.childhood.pedal, Branch: 2)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Pedal-Post-Rush/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ৩ডি পপ-আউট কুরিয়ার ক্যারেক্টার ও ডজ ডেলিভারি, সিটি ডিসপ্যাচ ডেস্ক ও রোজ রো ফার্স্ট এডিশন, ট্রাফিক উইভিং, টার্গেট মেইলবক্স, পেপার ডেলিভার্ড ফিনিশ, কালেক্ট রেয়ার স্ট্যাম্পস, ১০০ রুট সিটি ডিসপ্যাচ বুক ও ১০০% অফলাইন প্লে)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Pedal-Post-Rush/raw_captures/) (Motorola Edge 50 রিয়েল-টাইম স্ক্রিন ক্যাপচার ও ব্রাঞ্চ ফ্রেম)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Pedal-Post-Rush/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ৩ডি পপ-আউট কুরিয়ার ক্যারেক্টার ও ডজ ডেলিভারি, সিটি ডিসপ্যাচ ডেস্ক ও রোজ রো ফার্স্ট এডিশন, ট্রাফিক উইভিং, টার্গেট মেইলবক্স, পেপার ডেলিভার্ড ফিনিশ, কালেক্ট রেয়ার স্ট্যাম্পস, ১০০ রুট সিটি ডিসপ্যাচ বুক ও ১০০% অফলাইন প্লে)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Pedal-Post-Rush/raw_captures/) (৮টি 1220×2712 Motorola Edge 50 লাইভ ডিভাইস ক্যাপচার)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: B1FB66EDBDA4BD5F25FB7342196E2454663FB991B351B8AB2F709D8328927931) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [pedal_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Pedal-Post-Rush/videos/pedal_trailer_portrait_9x16.mp4) (Motorola Edge 50 ফোন থেকে সরাসরি রেকর্ড করা লাইভ ড্রাইভ, ১.৩৫x আর্কেড পেস, bell/post/stamp/finish অরিজিনাল অডিও, অ্যাকশন স্টিকার্স ও গুগল প্লে এন্ডকার্ড)
@@ -195,8 +195,8 @@
 ---
 
 ### 19. Slap-and-Run (com.childhood.slaprun, Branch: 3)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Slap-and-Run/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ৩ডি পপ-আউট রানার ক্যারেক্টার ও স্ল্যাপ স্প্রিন্ট, বোর্ডওয়াক চেজ ও সানরাইজ পিয়ার, আউটরান দ্য ক্রাউড, চুজ ইওর লেন ও পুদিনা বুস্ট প্যাডস, ফিনিশিং স্প্রিন্ট, সুপার মাল্টিপ্লায়ার কিক রানওয়ে, পিয়ার ক্লিয়ার্ড স্কোর ২১ ও ১০০ কোস্টাল পিয়ার্স ম্যাপ)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Slap-and-Run/raw_captures/) (গেম টেস্ট আর্কিটেকচার থেকে সরাসরি রেন্ডার করা ২৭৮টি লাইভ সোয়াইপ ফ্রেম)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Slap-and-Run/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ৩ডি পপ-আউট রানার ক্যারেক্টার ও স্ল্যাপ স্প্রিন্ট, বোর্ডওয়াক চেজ ও সানরাইজ পিয়ার, আউটরান দ্য ক্রাউড, চুজ ইওর লেন ও পুদিনা বুস্ট প্যাডস, ফিনিশিং স্প্রিন্ট, সুপার মাল্টিপ্লায়ার কিক রানওয়ে, পিয়ার ক্লিয়ার্ড স্কোর ২১ ও ১০০ কোস্টাল পিয়ার্স ম্যাপ)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Slap-and-Run/raw_captures/) (৮টি 1220×2712 Motorola Edge 50 লাইভ ডিভাইস ক্যাপচার)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: 239D85BD9037B5F150DD439D5C9BFEA96BB132B0E62FEA13C01D96FA568E6C75) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
   - [slaprun_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Slap-and-Run/videos/slaprun_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, start/tag/boost/launch/finish অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
@@ -205,72 +205,72 @@
 ---
 
 ### 20. Merge-Pair-Pastry (com.childhood.mergepair, Branch: 4)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: সি-সাইড প্যাটসেরি হোম ও স্ট্রবেরি ম্যাকারন পপ-আউট, স্লাইড অ্যান্ড ম্যাচ ও পেস্ট্রি গ্লাইডিং, সার্ভ ১০০ অর্ডারস ও লেমন টার্ট টিকেট, জুবিলি কেক ৩-টায়ার মাল্টিপ্লায়ার, শেফস রেসিপি বুক ও ৯টি সিক্রেট পেস্ট্রি, চেইন কম্বো ক্যাসকেড, প্ল্যান এভরি মুভ ও বিস্কুট অবস্ট্যাকলস, ১০০% অফলাইন প্লে ও ১০০ সার্ভিস স্টেজ)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/raw_captures/) (১৩৯টি লাইভ সোয়াইপ ও গেমপ্লে ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল পিয়ার স্টোর ক্যাপচার)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `df908faecd357d0f597f4b55fc1f54ea96b1a690a6aa757c42d43a04218e8444`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `merge_pair_pastry_screenshot_01..08.png`: MERGE PAIRS. SERVE SWEET ART!, SLIDE & MATCH DELICIOUS TREATS!, FILL EVERY SERVICE TICKET!, UNLOCK THE 3-TIER JUBILEE!, DISCOVER ALL 9 GOURMET SWEETS!, LINE UP SMART CHAIN REACTIONS!, BEAT BISCUIT COUNTER BLOCKERS!, PLAY ANYWHERE. REPLAY ANY ORDER! — সব ব্রোকেন `▯` গ্লিফ ফিক্সড)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/raw_captures/) (৮টি ফুল-রেজ `1080×1920` গেমপ্লে ও রেসিপি বুক ক্যাপচার)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `df908faecd357d0f597f4b55fc1f54ea96b1a690a6aa757c42d43a04218e8444`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `56250bd22d76a7fc4d1e16b12907bda3fdddcc4ec30e9fdc2b6f08830b27ff68`)
 * **ভিডিও ট্রেইলার**:
-  - [mergepair_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/videos/mergepair_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, slide/land/merge/serve/close অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [mergepair_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/videos/mergepair_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [mergepair_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/videos/mergepair_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, slide/land/merge/serve/close অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
+  - [mergepair_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Merge-Pair-Pastry/videos/mergepair_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
 ### 21. Latchloom-Rings (com.childhood.latchloomrings, Branch: 5)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ট্যাকটাইল পাজল ওয়ার্কশপ ও থিক এনামেল সি-রিংস পপ-আউট, টার্ন দ্য রিংস ও ৩৬০° রিম কন্ট্রোলস, লাইন আপ গ্যাপস ও সেভেন স্টিচেস লুম, নাইট ওয়ার্কবেঞ্চ ও কমফোর্ট লাইটিং, স্লাইড পিন্স ও ডিরেকশনাল অ্যারো ল্যাচ, রিলিজ স্পার্কস ও এনামেল শেকস বার্স্ট, ফাইন্ড গোল্ড কিজ ও সিল্ড রিংস, দ্য মাস্টারওয়ার্ক ও ১০০টি লেভেল)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/raw_captures/) (১৩৫টি লাইভ রিং রোটেশন ও গেমপ্লে ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল স্টোর ক্যাপচার)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `54f84559831cd5a78aeaa351f482060a665b2db14fb88b1ae357a89a2e12724b`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড `latchloom_screenshot_01..08.png`: ট্যাকটাইল পাজল ওয়ার্কশপ, টার্ন দ্য রিংস ৩৬০° রিম স্লাইড, লাইন আপ গ্যাপস, স্লাইড পিন্স ফ্রি, রিলিজ স্পার্কস নাইট মোড, ফাইন্ড গোল্ড কিজ অ্যান্ড সিলস, বিউটিফুলি আনল্যাচড ভিক্টরি ও দ্য মাস্টারওয়ার্ক ১০০ লেভেলস)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/raw_captures/) (৯টি লাইভ Motorola Edge 50 `ZD222PJ69H` ফুল-স্ক্রিন `1220×2712` গেমপ্লে ও ইউআই ক্যাপচার `All tests passed!`)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (RGBA, SHA256: `e6b6a34ab5732abfc95f827ce781b9da587b627cec01ee1afe231ec284e56f56`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `adab088240d0e9d0dee50328ae1c5c0d36fe5e234a32312029cfd9437083a8ce`)
 * **ভিডিও ট্রেইলার**:
-  - [latchloom_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/videos/latchloom_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, workshop.ogg ও tick/locked/release_chime/win অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [latchloom_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/videos/latchloom_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [latchloom_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/videos/latchloom_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, লাইভ Motorola Edge 50 গেমপ্লে ফুটেজ, `workshop.ogg` ও `tick/release_chime/win.wav` ৪৪.১ kHz স্টিরিও অরিজিনাল অডিও, ৪টি অ্যাকশন কলআউট ও গুগল প্লে এন্ডকার্ড)
+  - [latchloom_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Latchloom-Rings/videos/latchloom_trailer_landscape_16x9.mp4) (1920×1080 Full HD, 17.50s ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
 ### 22. Block-Grove-Puzzle (com.childhood.block, Branch: block)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: কাম বোটানিক্যাল পাজল ও স্প্রিগ ৩ডি পপ-আউট, ক্লিয়ার রোজ অ্যান্ড কলামস ও জেড গার্ডিয়ান, গ্যাদার ব্লসমস ও কয়েন চেস্ট, মিট স্প্রিগ ও গাইডেড ক্লিয়ার্স, ডেইলি কোয়েস্টস ও মুন ফাউন্টেন, আনলক প্ল্যান্টার্স ও ডাস্ক প্যালেট, আনটাইমড ক্লাসিক ও নো টাইমার প্রেসার, ১০০% অফলাইন প্লে ও কাম এএসএমআর)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/raw_captures/) (১৩৫টি লাইভ প্লেসমেন্ট ও গেমপ্লে ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল স্টোর ক্যাপচার)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `0b93aea2f05065c044ece50b70241c71a4a2cf5a2191df16d23a3be0a9031cf4`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/screenshots/) (৮টি ১০৮০×১৯২০ আল্ট্রা ৩ডি পপ-আউট কার্ড: `block_grove_screenshot_01..08.png` — লাইভ Motorola Edge 50 `1220×2712` ক্যাপচার, স্প্রিগ ও জেড গার্ডিয়ান ৩ডি পপ-আউট, টুইলাইট-পুদিনা থিম)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/raw_captures/) (১০টি লাইভ ফোন `1220×2712` ক্লিন ক্যাপচার ও মাল্টি-ওয়েভ গার্ডিয়ান ফ্রেম)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (RGBA PNG, SHA256: `0b93aea2f05065c044ece50b70241c71a4a2cf5a2191df16d23a3be0a9031cf4`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [block_grove_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/videos/block_grove_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, grove-loop.wav ও select/place/clear/reward/win অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [block_grove_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/videos/block_grove_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [block_grove_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/videos/block_grove_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -26.2 dB / max -11.0 dB`, `grove-loop.wav` ও `select/place/clear/reward/win.wav` আসল অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [block_grove_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Block-Grove-Puzzle/videos/block_grove_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -26.2 dB / max -11.0 dB`, ল্যান্ডস্কেপ গেমপ্লে ও এন্ডকার্ড)
 
 ---
 
 ### 23. Bolt-&-Balance (com.childhood.boltbalance, Branch: Bolt-&-Balance)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: উডেন ওয়ার্কশপ হোম ও আউল ম্যাসকট ৩ডি পপ-আউট, আ লিটল ব্যালেন্স ও রিয়েল রিগ ফিজিক্স, কার্গো সেফ অ্যান্ড ডেলিভার ইন স্টাইল, থ্রি পিন্স ডাউন ও আর্কেড ক্লিয়ার, ডেইলি জবস ও ফ্রেশ পাজলস এভরি ডে, মেক ইট ইওরস ও কাস্টম স্ক্রু স্কিন্স, নেক্সট ডেলিভারি ও ১৩২টি ফিজিক্স রিগস, ১০০% অফলাইন প্লে ও এএসএমআর স্ক্রু সাউন্ডস)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/raw_captures/) (১৩৫টি লাইভ স্ক্রু আনলকিং ও ব্যালেন্স ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল স্টোর ক্যাপচার)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `085697a30fddbce5741133acbabfa51d13216462e0407499b6bef8ad8ef7687e`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/screenshots/) (৮টি ১০৮০×১৯২০ আল্ট্রা ৩ডি পপ-আউট কার্ড: `bolt_and_balance_screenshot_01..08.png` — বর্তমান `Screw Grove: Wood Puzzle` লাইভ Motorola Edge 50 `1220×2712` ক্যাপচার, আউল ম্যাসকট ও ব্রাস/জেড/রোজ/সিলভার স্ক্রু ৩ডি পপ-আউট)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/raw_captures/) (১০টি লাইভ ফোন `1220×2712` ক্লিন ক্যাপচার ও মাল্টি-লেভেল Forge2D ফিজিক্স ফ্রেম)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (`store/final/app-icon-512.png`, SHA256: `b5f07359e5c1564383bbe2e0422b78c6a950dd7750caad033ae7f3e5afcd146e`) ও আপডেটেড 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [bolt_and_balance_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/videos/bolt_and_balance_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, workshop_loop.wav ও click/unscrew/wood/settle/win অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [bolt_and_balance_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/videos/bolt_and_balance_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [bolt_and_balance_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/videos/bolt_and_balance_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -21.8 dB / max -4.3 dB`, `workshop_loop.wav` ও `click/unscrew/wood/settle/win.wav` আসল অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [bolt_and_balance_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Bolt-and-Balance/videos/bolt_and_balance_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -21.8 dB / max -4.3 dB`, ল্যান্ডস্কেপ গেমপ্লে ও এন্ডকার্ড)
 
 ---
 
 ### 24. Cable-Garden (com.childhood.cablegarden, Branch: Cable-Garden)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Cable-Garden/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: আনট্যাঙ্গল দ্য লাইটস ও ফিলামেন্ট বাল্ব ৩ডি পপ-আউট, ড্র্যাগ স্ন্যাপ অ্যান্ড গ্লো ও গাইডেন্স হ্যান্ড, ফিক্সড ব্রাস অ্যাঙ্করস ও ট্রেলিস মাউন্টস, ফাইন্ড দ্য রাইট মাউন্ট ও ক্যাবল রিচ, ওয়েক দ্য হোল গার্ডেন ও গার্ডেন লিট গ্লো, ১২৬ কোজি গার্ডেনস ও ৬টি চ্যাপ্টার জার্নি, নিউ ট্যাঙ্গলস অ্যান্ড আইডিয়াস ও ডুয়াল সার্কিটস, ১০০% অফলাইন প্লে ও নো টাইমার রিলাক্সেশন)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Cable-Garden/raw_captures/) (১৩৫টি লাইভ গেমপ্লে ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল স্টোর ক্যাপচার)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `bb311d00096aa751b5e853279491665913684803aee0e1da836c7327cbe823c6`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Cable-Garden/screenshots/) (৮টি ১০৮০×১৯২০ আল্ট্রা ৩ডি পপ-আউট কার্ড: `cable_garden_screenshot_01..08.png` — লাইভ Motorola Edge 50 `1220×2712` ক্যাপচার, ফিলামেন্ট বাল্ব/মাশরুম/রেলিকস/স্টারলাইট মথ ৩ডি পপ-আউট)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Cable-Garden/raw_captures/) (১০টি লাইভ ফোন `1220×2712` ক্লিন ক্যাপচার ও মাল্টি-গার্ডেন ড্র্যাগ গেমপ্লে ফ্রেম)
+* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (RGBA PNG, SHA256: `bb311d00096aa751b5e853279491665913684803aee0e1da836c7327cbe823c6`) ও 1024×500 ফিচার গ্রাফিক ব্যানার
 * **ভিডিও ট্রেইলার**:
-  - [cable_garden_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Cable-Garden/videos/cable_garden_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৩৫x আর্কেড পেস, garden_evening.wav ও tap/pickup/snap/clear/win অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [cable_garden_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Cable-Garden/videos/cable_garden_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [cable_garden_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Cable-Garden/videos/cable_garden_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -19.0 dB / max -2.1 dB`, `garden_evening.wav` ও `tap/pickup/snap/clear/win.wav` আসল অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [cable_garden_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Cable-Garden/videos/cable_garden_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও, `mean -19.0 dB / max -2.1 dB`, ল্যান্ডস্কেপ গেমপ্লে ও এন্ডকার্ড)
 
 ---
 
 ### 25. Carve-the-Shape (com.childhood.carvetheshape, Branch: Carve-the-Shape)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: থ্রিডি লেদ কার্ভিং ও ফ্লাইং শেভিংস, স্মুথ স্যান্ডিং উইথ স্পঞ্জ টুল, স্প্রে পেইন্ট অ্যান্ড স্টেনসিল ডেকোরেশনস, ফিনিশড হাই-গ্লস ৩ডি ভ্যাস অন টার্নটেবল, কালেক্টর অকশন বিডিং, সোল্ড ফর গোল্ড কয়েনস উইথ অ্যাপ্লজ, ১০০ লেভেল সেন্টেনিয়াল ক্রাউন ক্যারিয়ার, সানলিট ৩ডি লেদ স্টুডিও আপগ্রেডস)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/raw_captures/) (১৩৫টি জেনুইন ৩ডি উডটার্নিং, স্যান্ডিং ও অকশন ফ্রেম, টেস্ট আর্কিটেকচার ও অফিসিয়াল স্টোর ক্যাপচার)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/screenshots/) (৮টি 1080×1920 ৩ডি পপ-আউট কার্ড `carve_the_shape_screenshot_01..08.png`: থ্রিডি লেদ কার্ভিং ও ফ্লাইং শেভিংস, স্পঞ্জ স্যান্ডিং, স্প্রে পেইন্ট অ্যান্ড স্টেনসিল ডেকোরেশনস, কালেক্টর অকশন বিডিং ও ক্যারিয়ার প্রোগ্রেশন)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/raw_captures/) (১০টি 1220×2712 জেনুইন লাইভ মটোরোলা এজ ৫০ ক্যাপচার — থ্রিডি উডটার্নিং, স্যান্ডিং, স্প্রে পেইন্টিং ও অকশন শট)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `550f614ee6b017242491d7421518bc01112f623785238661f9e155dabec3ab50`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `8de36b20e2971fa50b86fe1512c0c76ce539000fef0fb05f03759c465ba5ef2e`)
 * **ভিডিও ট্রেইলার**:
-  - [carve_the_shape_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/videos/carve_the_shape_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, ১.৮x আর্কেড পেস, ইউজারের মটোরোলা এজ ৫০ লাইভ ৩ডি উডটার্নিং লেদ ফুটেজ, workshop-loop.wav ও select/carve/unlock/success অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [carve_the_shape_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/videos/carve_the_shape_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো, লাইভ ফোন ফিড ও ৮৮০×৮৮০ ম্যাক্রো জুম)
+  - [carve_the_shape_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/videos/carve_the_shape_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -24.6 dB / max -9.1 dB`, লাইভ মটোরোলা এজ ৫০ ৩ডি উডটার্নিং লেদ ফুটেজ, `workshop-loop.wav` ও `select/carve/unlock/success.wav` অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
+  - [carve_the_shape_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Carve-the-Shape/videos/carve_the_shape_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -24.6 dB / max -9.1 dB`, সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো, লাইভ ফোন ফিড ও ৮৮০×৮৮০ ম্যাক্রো জুম)
 
 ---
 
 ### 26. Color-Courtyard (com.childhood.colorcourtyard, Branch: Color-Courtyard)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Color-Courtyard/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: ম্যাচ আ নাম্বার ও ওয়াটার লিলি ব্লসম ৩ডি পপ-আউট, ক্রিয়েটিভ ফ্রি কালার ও আর্টিস্ট প্যালেট/ব্রাশ, ১২০+ অরিজিনাল পেজস ও পিপ দ্য বার্ড ম্যাসকট, কালার ট্রেইল অ্যাডভেঞ্চার ও ট্রফি, লাকি স্পিন ও চেস্টস গোল্ডেন স্টার, ডেইলি গোলস ও গোল্ড কয়েনস, স্টুডিও শপ ও পেইন্ট রোলার, মেক রুম ফর কোয়াইট ও ১০০% অফলাইন এএসএমআর অডিও)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Color-Courtyard/raw_captures/) (৯টি জেনুইন লাইভ ফোন গেমপ্লে ও ইউআই ফ্রেম: নাম্বরড কালারিং, ফ্রি মোড, অ্যাডভেঞ্চার ম্যাপ, স্পিন হুইল, শপ, ডেইলি ও সেটিংস)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Courtyard/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: MATCH A NUMBER. BLOOM COURTYARDS!, TAP NUMBERS & FILL EVERY SCENE, BEAUTIFULLY COLORED & WON!, EXPLORE WILD ART CHAPTERS!, PICK ANY SHADE. CREATE YOUR STYLE!, SPIN THE WHEEL. OPEN TREASURES!, UNLOCK CUTIES. UPGRADE TOOLS!, CALMING AUDIO & ZERO INTERNET!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Courtyard/raw_captures/) (৯টি সম্পূর্ণ-স্ক্রিন লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: হোম, অ্যাডভেঞ্চার ম্যাপ, লাকি স্পিন, স্টুডিও শপ, ডেইলি গোলস, সেটিংস, নাম্বরড কালারিং, ভিক্টরি ও ফ্রি প্যালেট — কোনো স্ট্যাটাস-বার, `Test Ad` বা `⊕` ক্রসহেয়ার নেই)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `197f41c7f5ec91046466dd521d56b888586d4dc34101c210436d2563335378f6`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `abafedb2e25f3e2c692a4d0061d7652d8ce3933f95d5fca7f1ee1fd9532d46bf`)
 * **ভিডিও ট্রেইলার**:
-  - [color_courtyard_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Color-Courtyard/videos/color_courtyard_trailer_portrait_9x16.mp4) (1080p মোবাইল পোর্ট্রেট, সন্তুষ্টিদায়ক ডায়নামিক কালার ফিলিং ও ট্যাপ রিপল, courtyard-loop.wav ও fill/unlock/win অরিজিনাল অডিও, অ্যাকশন পপআপ ও গুগল প্লে এন্ডকার্ড)
-  - [color_courtyard_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Color-Courtyard/videos/color_courtyard_trailer_landscape_16x9.mp4) (সিনেমাটিক ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো, লাইভ ক্যানভাস ও ৮৮০×৮৮০ ম্যাক্রো জুম)
+  - [color_courtyard_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Courtyard/videos/color_courtyard_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও `mean -18.8 dB / max -3.2 dB`, লাইভ Motorola Edge 50 গেমপ্লে ফুটেজ, `courtyard-loop.wav` ও `tap/fill/hint/win/reward` অরিজিনাল অডিও, অ্যাকশন কলআউট ও গুগল প্লে এন্ডকার্ড)
+  - [color_courtyard_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Courtyard/videos/color_courtyard_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC `44100 Hz` স্টিরিও `mean -18.8 dB / max -3.2 dB`, ডুয়াল-ক্যামেরা ল্যান্ডস্কেপ ১৬:৯ প্রোমো ও গুগল প্লে এন্ডকার্ড)
 
 ---
 
@@ -285,12 +285,12 @@
 ---
 
 ### 28. Domino-Detour (com.childhood.dominodetour, Branch: Domino-Detour)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Domino-Detour/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: RING EVERY BELL, TWO BELLS ONE PUSH, ALIGN EVERY TURN, READY TO CHAIN, SATISFYING TOPPLES!, 50 CRAFTED BOARDS, BELLMAKER WORKSHOP, DAILY PRIZES & SPIN)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Domino-Detour/raw_captures/) (৬টি লাইভ Motorola Edge 50 গেমপ্লে ক্যাপচার + ২৮.১সে লাইভ ৬০fps ফোন রেকর্ডিং + ওয়ার্কশপ/ডেইলি স্টোর শট)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Domino-Detour/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: RING EVERY BELL, TWO BELLS ONE PUSH, ALIGN EVERY TURN, READY TO CHAIN, SATISFYING TOPPLES!, 50 CRAFTED BOARDS, BELLMAKER WORKSHOP, DAILY PRIZES & SPIN)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Domino-Detour/raw_captures/) (৯টি সম্পূর্ণ-স্ক্রিন লাইভ Motorola Edge 50 ফ্রেম `1220×2712`: হোম, লেভেল ১, রান, রোটেট, বেল চেন, লেভেল ২, অ্যাডভেঞ্চার ম্যাপ, কয়েন শপ ও ডেইলি/স্পিন রিওয়ার্ডস)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `c9c8d83285e1285cdd0f0f4d29c503225d574404bce543d6775e4efd034c268a`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `a1aef0947f9c40f5897ba137e0ad4f255c377bb6212e71b7585f9e2e84f6bb7c`)
 * **ভিডিও ট্রেইলার**:
-  - [domino_detour_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Domino-Detour/videos/domino_detour_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, লাইভ Motorola Edge 50 ৬০fps গেমপ্লে ফুটেজ, `workshop_loop.wav` ও `select/place/push/topple/bell/win` অরিজিনাল অডিও ও গুগল প্লে এন্ডকার্ড)
-  - [domino_detour_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Domino-Detour/videos/domino_detour_trailer_landscape_16x9.mp4) (1920×1080 Full HD ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [domino_detour_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Domino-Detour/videos/domino_detour_trailer_portrait_9x16.mp4) (1080×1920 Full HD, `17.50s`, AAC `44100 Hz` স্টিরিও, লাইভ Motorola Edge 50 ৬০fps গেমপ্লে ফুটেজ, `workshop_loop.wav` ও `select/place/push/topple/bell/win` অরিজিনাল অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [domino_detour_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Domino-Detour/videos/domino_detour_trailer_landscape_16x9.mp4) (1920×1080 Full HD, `17.50s` ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
@@ -317,12 +317,12 @@
 ### 31. Night-Market-Minute (com.childhood.nightmarketminute, Branch: Night-Market-Minute)
 > [!NOTE]
 > পূর্ববর্তী কিউ-লিস্টে থাকা `Merge-Market` ব্রাঞ্চটি `project-game.git` রিপোজিটরিতে বিদ্যমান না থাকায় `Meadow-Claim`-এর পরবর্তী প্রকৃত বর্ণানুক্রমিক ব্রাঞ্চ `origin/Night-Market-Minute`-কে ৩১তম গেম হিসেবে প্রসেস করা হয়েছে।
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: COOK UNDER LANTERNS, SERVE HAPPY REGULARS, PREP SPICY ORDERS, SIZZLE ON THE GRIDDLE, BREW MASALA CHAI!, RACK UP BIG TIPS, UPGRADE YOUR STALL, PLAY ANYWHERE OFFLINE)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/raw_captures/) (৭টি নেটিভ ল্যান্ডস্কেপ গেমপ্লে ও শপ ক্যাপচার + ৪১.৭সে লাইভ Motorola Edge 50 ৬০fps ল্যান্ডস্কেপ রেকর্ডিং)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/screenshots/) (৮টি 1080×1920 ৩ডি পপ-আউট কার্ড `night_market_minute_screenshot_01..08.png`: COOK UNDER GOLDEN LANTERNS, PREP SPICY STREET ORDERS, SIZZLE ON THE GRIDDLE, SERVE FAST TRIGGER FEVER!, RACK UP BIG TIPS!, UPGRADE YOUR NIGHT STALL, TOUR EVERY MARKET LANE, NIGHT MARKET MINUTE!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/raw_captures/) (১০টি 2712×1220 জেনুইন লাইভ মটোরোলা এজ ৫০ ল্যান্ডস্কেপ ক্যাপচার — হোম, আপগ্রেড, স্পিন, জার্নি, জার্নাল, গ্রিডল রাশ, ফিভার ও ভিক্টরি স্ক্রিন)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `245e8b137c6a0cb9a5dadf8e7c802155dd1bc19c2c645da99cb796b4a14ff586`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `2c90eee839de39186ae16dff0853eba9753fc04fa84ce8f51260b8d75f308260`)
 * **ভিডিও ট্রেইলার**:
-  - [night_market_minute_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/videos/night_market_minute_trailer_portrait_9x16.mp4) (1080×1920 Full HD ডুয়াল-ক্যামেরা পোর্ট্রেট প্রোমো, লাইভ Motorola Edge 50 ফুটেজ + গ্রিডল জুম, `lantern_evening.wav` ও `tap/prep/sizzle/ready/serve/win/unlock` অরিজিনাল অডিও)
-  - [night_market_minute_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/videos/night_market_minute_trailer_landscape_16x9.mp4) (1920×1080 Full HD ওয়াইডস্ক্রিন ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [night_market_minute_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/videos/night_market_minute_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -22.9 dB / max -6.1 dB`, লাইভ মটোরোলা এজ ৫০ গ্রিডল রাশ + ২x ফিভার ফুটেজ, `lantern_evening.wav` ও `prep/sizzle/ready/serve/win/unlock` অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [night_market_minute_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Night-Market-Minute/videos/night_market_minute_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -22.9 dB / max -6.1 dB`, ওয়াইডস্ক্রিন ১৬:৯ প্রোমো, ওভারল্যাপমুক্ত কলআউট ও গুগল প্লে এন্ডকার্ড)
 
 ---
 
@@ -347,12 +347,12 @@
 ---
 
 ### 34. Pocket-Pinball-Expedition (com.childhood.pocketpinballexpedition, Branch: Pocket-Pinball-Expedition)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: LAUNCH THE EXPEDITION!, AIM JACKPOTS & ORBIT LANES, IGNITE HUGE 2x COMBO HITS, SMASH BUMPERS TO 31,500+, SAVE EVERY DRAIN SHOT!, CONQUER EACH BOSS CHAPTER, EQUIP DRONES & DRAIN SHIELDS, MASTER THE EXPEDITION!)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` টেবিল/বাম্পার/ফ্লিপার/চ্যাপ্টার ক্যাপচার + ৩০.৬৩সে ৬০fps পিনবল রেকর্ডিং)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/screenshots/) (৮টি 1080×1920 ৩ডি পপ-আউট কার্ড `pocket_pinball_expedition_screenshot_01..08.png`: LAUNCH THE EXPEDITION!, AIM JACKPOTS & ORBIT LANES, IGNITE HUGE 2x COMBO HITS, SMASH BUMPERS TO 100,000+, SAVE EVERY DRAIN SHOT!, CONQUER EACH BOSS CHAPTER, EQUIP DRONES & DRAIN SHIELDS, MASTER THE EXPEDITION!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/raw_captures/) (১০টি 1220×2712 জেনুইন লাইভ মটোরোলা এজ ৫০ ক্যাপচার — ক্রসহেয়ারমুক্ত `107,500+` স্কোর, `7x` হাইপার বুস্ট ও অ্যাডভেঞ্চার টেবিল + ৪১.৬৪সে ৬০fps রেকর্ডিং)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `e585cf1f3bfccd7a8a618662678dd740d24616ba199a339dfb351643f19ee47e`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `594a23469bd5c8484c54d99377b0d1ad2c554f57bfbf225f73685d6f644efd4f`)
 * **ভিডিও ট্রেইলার**:
-  - [pocket_pinball_expedition_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/videos/pocket_pinball_expedition_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, লাইভ Motorola Edge 50 ৬০fps টেবিল অ্যাকশন, `ambient.wav` ও `launch/bumper/flipper/beacon/gate/win` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [pocket_pinball_expedition_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/videos/pocket_pinball_expedition_trailer_landscape_16x9.mp4) (1920×1080 Full HD ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [pocket_pinball_expedition_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/videos/pocket_pinball_expedition_trailer_portrait_9x16.mp4) (1080×1920 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -22.6 dB / max -7.0 dB`, ক্রসহেয়ারমুক্ত লাইভ মটোরোলা এজ ৫০ পিনবল জ্যাকপট ফুটেজ, `waypoint_current.wav` ও `launch/bumper/flipper/beacon/gate/choice/win` অডিও ও গুগল প্লে এন্ডকার্ড)
+  - [pocket_pinball_expedition_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/videos/pocket_pinball_expedition_trailer_landscape_16x9.mp4) (1920×1080 H.264, `17.50s`, AAC 44100 Hz স্টিরিও `mean -22.6 dB / max -7.0 dB`, ক্লিপমুক্ত `POCKET PINBALL` টাইটেলসহ ওয়াইডস্ক্রিন ১৬:৯ প্রোমো)
 
 ---
 
@@ -367,12 +367,12 @@
 ---
 
 ### 36. Switchyard-Minute (com.childhood.switchyardminute, Branch: Switchyard-Minute)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড — মিক্সড পোর্ট্রেট হাব + হরাইজন্টাল এক্সপ্রেস ইয়ার্ড: COMMAND THE EXPRESS YARD!, GUIDE TRAINS TO COLOR PLATFORMS, SWITCH LANES AT FULL STEAM!, BEAT THE RUSH WITHOUT WRECKS!, EVERY CAR TO ITS HOME PLATFORM, UPGRADE BRAKE & SIGNAL HOLDS, COLLECT CLASSIC COPPER & MIDNIGHT, CLIMB FROM LOCAL TO EXPRESS CHIEF!)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` পোর্ট্রেট `1220×2712` + ল্যান্ডস্কেপ `2712×1220` ক্যাপচার `All tests passed!` + ১৪.৭৪সে ৬০fps ল্যান্ডস্কেপ ট্রেন-রাউটিং রেকর্ডিং)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড — মিক্সড ল্যান্ডস্কেপ এক্সপ্রেস ইয়ার্ড + পোর্ট্রেট হাব: COMMAND THE EXPRESS YARD!, HOLD & BRAKE CLOSE CALLS!, NIGHT SIGNALS & LANTERN RUSH, BEAT THE CLOCK & WIN REWARDS, MEET MIRA AT CENTRAL STATION, UPGRADE BRAKES & SHIFT CLOCKS, COLLECT CLASSIC TO MIDNIGHT FLEETS, CLIMB TO EXPRESS CHIEF!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/raw_captures/) (৯টি লাইভ Motorola Edge 50 `ZD222PJ69H` পোর্ট্রেট `1220×2712` + ল্যান্ডস্কেপ `2712×1220` ক্যাপচার `All tests passed!` — ক্লিন ক্রসহেয়ার-মুক্ত এক্সপ্রেস ইয়ার্ড ও নাইট শিফট + ৩৫.১১সে ৬০fps ল্যান্ডস্কেপ ট্রেন-রাউটিং রেকর্ডিং)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `ac02bb4cc0d907a959bd2bd2f860b6cf695d9b737abab8b8fee5156f9a35b503`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `8b5f482db1f991927f4e4575abc2162d3477c755da421394dea1fafa9bbb3dd9`)
 * **ভিডিও ট্রেইলার**:
-  - [switchyard_minute_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/videos/switchyard_minute_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, লাইভ Motorola Edge 50 ল্যান্ডস্কেপ এক্সপ্রেস ইয়ার্ড ফুটেজ + ইনসেট ফ্লিট ক্যাম, `night_shift.wav` ও `ui/dispatch/switch/train_running/arrival/perfect/win` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [switchyard_minute_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/videos/switchyard_minute_trailer_landscape_16x9.mp4) (1920×1080 Full HD ওয়াইডস্ক্রিন ১৬:৯ প্রোমো)
+  - [switchyard_minute_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/videos/switchyard_minute_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, H.264/AAC 44100Hz স্টিরিও `mean -21.8 dB / max -3.6 dB`, লাইভ Motorola Edge 50 এক্সপ্রেস ইয়ার্ড + সিগন্যাল হোল্ড + পোর্ট্রেট ইনসেট, `night_shift.wav` ও `ui/dispatch/switch/arrival/perfect/badge/win.wav` অডিও + গুগল প্লে এন্ডকার্ড)
+  - [switchyard_minute_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Switchyard-Minute/videos/switchyard_minute_trailer_landscape_16x9.mp4) (1920×1080 Full HD ওয়াইডস্ক্রিন ১৬:৯ প্রোমো, `mean -21.8 dB / max -3.6 dB`)
 
 ---
 
@@ -397,12 +397,12 @@
 ---
 
 ### 39. Can-Smash (com.childhood.smash, Branch: can_smash, distinct from #5 Smash-DIY-ASMR)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: AIM THE CANNON! BLAST EVERY STACK!, LOCK & AIM AT SWEET SPOT BASES, SEND TIN CANS FLYING HIGH!, CRUSH WOOD & COMBO STACKS!, SCORE MASSIVE SMASH COMBOS!, UNLOCK EXTRA CANNON & LIVES!, CLIMB THE BOARDWALK RANKS!, TAP. FIRE. SMASH THEM ALL!)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ২.৫ডি ক্যানন-ফায়ারিং, `COMBO x3` ও লেভেল ২ ১৩-ক্যান স্ট্যাক ক্যাপচার `All tests passed!` + ২৫.৩৬সে ৬০fps রেকর্ডিং)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/screenshots/) (৮টি 1080×1920 ক্লিন ট্রান্সপারেন্ট ৩ডি পপ-আউট কার্ড `can_smash_screenshot_01..08.png`: AIM THE CANNON! BLAST EVERY STACK!, SHATTER BOTTLES & TIN BRIDGES!, CRUSH HEAVY WOOD STACKS!, CLEAR THE TABLE EARN BIG GOLD!, PLAY ON THE SUNNY BEACH!, STOCK UP ON COIN TREASURE!, CLIMB WORLD LEADERBOARDS!, TAP. FIRE. SMASH THEM ALL!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/raw_captures/) (৮টি 1220×2712 জেনুইন লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার `All tests passed!` — ক্লিন ক্রসহেয়ার-মুক্ত হাব, শপ, লিডারবোর্ড, প্রোফাইল, ডুয়াল ক্যান স্ট্যাক `COMBO x3`/`x4`, বটল-ক্রাশ, ক্রেট-ফোর্ট্রেস ও ভিক্টরি ফায়ারওয়ার্কস + ২২.৩৬সে ৬০fps রেকর্ডিং)
 * **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `147863300810f9dd68009da02210bdc65ff3e8202c8c23b77b65e27ec58b5ddd`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `52e29f9e7636c01ae3fe3d459764289b46dc696768bc5f282ff17bb9802dd3c2`)
 * **ভিডিও ট্রেইলার**:
-  - [can_smash_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/videos/can_smash_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, লাইভ Motorola Edge 50 ফুটেজ, `bgm.wav` ও `cannon_fire/can_hit/coins/level_win/break/combo` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [can_smash_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/videos/can_smash_trailer_landscape_16x9.mp4) (1920×1080 Full HD ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [can_smash_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/videos/can_smash_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, H.264/AAC 44100Hz স্টিরিও `mean -8.6 dB / max 0.0 dB`, কোনো `"Loading..."` কাট বা ক্রসহেয়ার ছাড়াই নিরবচ্ছিন্ন লাইভ Motorola Edge 50 ক্যানন-ফায়ারিং + SMASH FEST ফায়ারওয়ার্কস ফুটেজ, `bgm.wav` ও `cannon_fire/can_hit/wood_hit/glass_break/break/combo/coins/level_win.wav` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
+  - [can_smash_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Can-Smash/videos/can_smash_trailer_landscape_16x9.mp4) (1920×1080 Full HD ওয়াইডস্ক্রিন ১৬:৯ প্রোমো, `mean -8.6 dB / max 0.0 dB`, `CAN SMASH` ক্লিপ-মুক্ত হেডারসহ)
 
 ---
 
@@ -437,12 +437,12 @@
 ---
 
 ### 43. Color-Sort (com.childhood.weatherlabsort, Branch: color_sort)
-* **ASO স্ক্রিনশট সেট**: [screenshots](file:///D:/souravshuvo.github.io/game_store_assets/Color-Sort/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: SORT EVERY WEATHER FLASK!, MATCH COLORS WITH PRECISION, TAP TO LIFT & POUR CLEAN!, SEAL EVERY PURE BOTTLE!, CHART THE SKY EXPEDITION!, UNLOCK AURORA & CRYSTAL FLASKS, CLAIM CHESTS & COIN SPINS!, POUR CALMLY. RESTORE THE SKY!)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///D:/souravshuvo.github.io/game_store_assets/Color-Sort/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার `01_home.png`–`08_level_complete.png`, Level 15 Storm Trial ও Level 16 BFS সলভ, `All tests passed!`, ৫২.৭৫সে ৬০fps রেকর্ডিং)
-* **আইকন ও ব্যানার**: অফিশিয়াল 512×512 আইকন (SHA256: `9458E19BB49EED7C736F2C4AB066347D7799D73D8E88DE797052E66AFE7D482F`) ও 1024×500 ফিচার গ্রাফিক ব্যানার (SHA256: `CFE3A6BB0356CF3CB1EB612C62B2BC8F95989BF5DAD60FF051A3E007BDC42085`)
+* **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট কার্ড: SORT EVERY WEATHER FLASK!, MATCH COLORS WITH PRECISION, TAP TO LIFT & POUR CLEAN!, SEAL EVERY PURE BOTTLE!, CHART THE SKY EXPEDITION!, UNLOCK AURORA & CRYSTAL FLASKS, CLAIM CHESTS & COIN SPINS!, POUR CALMLY. RESTORE THE SKY!)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার `01_home.png`–`08_level_complete.png`)
+* **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/icon/icon_512.png) (512×512 RGBA, SHA256: `9458E19BB49EED7C736F2C4AB066347D7799D73D8E88DE797052E66AFE7D482F`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, SHA256: `CFE3A6BB0356CF3CB1EB612C62B2BC8F95989BF5DAD60FF051A3E007BDC42085`)
 * **ভিডিও ট্রেইলার**:
-  - [color_sort_trailer_portrait_9x16.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Color-Sort/videos/color_sort_trailer_portrait_9x16.mp4) (1080×1920 Full HD, 17.50s, `2,052,524` B, `assets/audio/observatory_loop.wav` ও `select/pour/vessel_complete/level_complete` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [color_sort_trailer_landscape_16x9.mp4](file:///D:/souravshuvo.github.io/game_store_assets/Color-Sort/videos/color_sort_trailer_landscape_16x9.mp4) (1920×1080 Full HD, 17.50s, `1,763,651` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [color_sort_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/videos/color_sort_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,612,424` B, `mean -21.0 dB / max 0.0 dB`, নোটিফিকেশন-মুক্ত `45.12s` Level 15 Storm Trial → Level 16 BFS লাইভ গেমপ্লে + `observatory_loop.wav` ও `select/pour/vessel_complete/level_complete/reward` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
+  - [color_sort_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Color-Sort/videos/color_sort_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,472,581` B, `mean -21.0 dB / max 0.0 dB`, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
@@ -478,11 +478,11 @@
 
 ### 47. Brain-Wink (com.childhood.brainwink, Branch: brain-wink)
 * **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট `1080×1920` কার্ড: `brain_wink_screenshot_01.png`–`brain_wink_screenshot_08.png`)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_notebook_match.png`–`08_discovery_solved.png`, `All tests passed!` + ৫৫.১৪সে রেকর্ডিং)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_notebook_match.png`–`08_discovery_solved.png`)
 * **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/icon/icon_512.png) (512×512 RGBA, `479,091` B, SHA256: `1787af6f1ba72c70d10bcfc164d0bac5ad4f8e406d200122e99c23aaf4078242`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, `102,088` B, SHA256: `cc2e12dbe64e5875895d30d9f133373cc9dfb17e3b5485ca1498611acb9278b0`)
 * **ভিডিও ট্রেইলার**:
-  - [brain_wink_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/videos/brain_wink_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,493,870` B, অরিজিনাল `ambience.wav` + SFX + গুগল প্লে এন্ডকার্ড)
-  - [brain_wink_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/videos/brain_wink_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,376,277` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [brain_wink_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/videos/brain_wink_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,456,553` B, `mean -19.2 dB / max -2.2 dB`, মোডাল-মুক্ত ও অ্যাড-মুক্ত `38.98s` লাইভ Level 1–4 + Daily Rabbit Coin Hunt + 3D Tea Stall গেমপ্লে, `All tests passed!`, অরিজিনাল `ambience.wav` + SFX + গুগল প্লে এন্ডকার্ড)
+  - [brain_wink_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Brain-Wink/videos/brain_wink_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,402,894` B, `mean -19.2 dB / max -2.2 dB`, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
@@ -498,21 +498,21 @@
 
 ### 49. Dots-and-Boxes (com.childhood.dotsandboxes, Branch: dot-and-box)
 * **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট `1080×1920` কার্ড: `dots_and_boxes_screenshot_01.png`–`dots_and_boxes_screenshot_08.png`)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_paper_trails.png`–`08_tactical_bot.png`, Paper Trails অ্যাডভেঞ্চার + Classic Lagoon 2P Double Capture + Tactical Bot গেমপ্লে, `All tests passed!` + ২১.৭৯সে গেমপ্লে রেকর্ডিং)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_paper_trails.png`–`08_tactical_bot.png`)
 * **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/icon/icon_512.png) (512×512 RGBA, `24,494` B, SHA256: `00778a00ef6cf01b542b65108962aacc2570411d4727e0c4c758eba7c2e10e00`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, `714,971` B, SHA256: `24e33c05a3980044955bb2bdb41473ff9f21bd98837c3d12a0a2a689b180dfd9`)
 * **ভিডিও ট্রেইলার**:
-  - [dots_and_boxes_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/videos/dots_and_boxes_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,566,337` B, `assets/music/cozy-puzzle.ogg` ও `assets/sfx/*.wav` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [dots_and_boxes_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/videos/dots_and_boxes_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,472,955` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [dots_and_boxes_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/videos/dots_and_boxes_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,439,296` B, `mean -17.5 dB / max 0.0 dB`, মেনু-মুক্ত `20.46s` নিরবচ্ছিন্ন Paper Trails Bramble Fox + Lagoon 2P + Tactical Bot লাইভ গেমপ্লে, `All tests passed!`, `assets/music/cozy-puzzle.ogg` ও `assets/sfx/*.wav` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
+  - [dots_and_boxes_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Dots-and-Boxes/videos/dots_and_boxes_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,367,329` B, `mean -17.5 dB / max 0.0 dB`, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
 ### 50. Kettle-Match (com.childhood.kettlematch, Branch: kettle_match)
 * **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট `1080×1920` কার্ড: `kettle_match_screenshot_01.png`–`kettle_match_screenshot_08.png`)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_kitchen.png`–`08_spin_rewards.png`, `All tests passed!` + ৩২.২২সে গেমপ্লে রেকর্ডিং)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_kitchen.png`–`08_spin_rewards.png`)
 * **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/icon/icon_512.png) (512×512 RGBA, `512,110` B, SHA256: `073d97e325c374b89476da5fe1d7841c8f7ea27e6976eb270669d75e3ac1cde1`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, `1,328,537` B, SHA256: `a0404feb2de4f1594def0b14a92e33c4ff7c4c7b53b5ad4957fbe083178fdf05`)
 * **ভিডিও ট্রেইলার**:
-  - [kettle_match_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/videos/kettle_match_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,941,439` B, অরিজিনাল `kitchen_loop.mp3` + SFX + গুগল প্লে এন্ডকার্ড)
-  - [kettle_match_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/videos/kettle_match_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,736,509` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [kettle_match_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/videos/kettle_match_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC 44100Hz ch2, 17.50s, `2,038,936` B, `mean -21.6 dB / max 0.0 dB`, শূন্য-`⊕` ও ক্লিপ-মুক্ত callout সহ `38.58s` লাইভ Level 1 + Level 5 Bow Tie গেমপ্লে, `All tests passed!`, অরিজিনাল `kitchen_loop.mp3` + SFX + গুগল প্লে এন্ডকার্ড)
+  - [kettle_match_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Kettle-Match/videos/kettle_match_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC 44100Hz ch2, 17.50s, `1,827,463` B, `mean -21.6 dB / max 0.0 dB`, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
@@ -528,11 +528,11 @@
 
 ### 52. SWAT (com.childhood.swat, Branch: killer)
 * **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট `1080×1920` কার্ড: `swat_screenshot_01.png`–`swat_screenshot_08.png`)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_swat.png`–`08_next_stage_action.png`, ৩-স্টার Stage Victory `685` pts + ২৩.৮৮সে ক্রসহেয়ার-মুক্ত রেকর্ডিং)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_swat.png`–`08_next_stage_action.png`, ৩-স্টার Level 30 Victory `3207` pts + Moonlight Level 85 ও অ্যাড/ক্রসহেয়ার-মুক্ত ১৬.৫৮সে রেকর্ডিং)
 * **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/icon/icon_512.png) (512×512 RGBA, `462,014` B, SHA256: `e01882f702b525264fd4affd3ac69d41bd9b4049a94d80c74044cf36042eeb1d`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, `692,544` B, SHA256: `c8a8c946c9cca5214d223d878e47dcb7f8cbfd15804a46773adf50ba42a86545`)
 * **ভিডিও ট্রেইলার**:
-  - [swat_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/videos/swat_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,612,566` B, `swat_bgm.wav` + অরিজিনাল ইনসেক্ট ট্যাপ ও কম্বো `.wav` + গুগল প্লে এন্ডকার্ড)
-  - [swat_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/videos/swat_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,430,421` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [swat_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/videos/swat_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,597,206` B, ইন-রেপো `assets/audio/*.wav` + `go/combo/countdown/finish` ও অরিজিনাল ইনসেক্ট ট্যাপ `.wav` + ৩-স্টার ভিক্টরি ও গুগল প্লে এন্ডকার্ড)
+  - [swat_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/SWAT/videos/swat_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,392,088` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
@@ -588,11 +588,11 @@
 
 ### 58. Tic-Tac-Toe (com.childhood.tictactoe, Branch: tic_tac_toe)
 * **ASO স্ক্রিনশট সেট**: [screenshots](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/screenshots/) (৮টি আল্ট্রা ৩ডি পপ-আউট `1080×1920` কার্ড: `tic_tac_toe_screenshot_01.png`–`tic_tac_toe_screenshot_08.png`)
-* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_tic_tac_toe.png`–`08_guided_lesson.png`, Solar Drake Boss + Aurora Duo Win + Cosmic AI Victory + ২৪.৫০সে রেকর্ডিং)
+* **র লাইভ ফ্রেম**: [raw_captures](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/raw_captures/) (৮টি লাইভ Motorola Edge 50 `ZD222PJ69H` ক্যাপচার: `01_home_tic_tac_toe.png`–`08_guided_lesson.png`, Solar Drake Boss + Aurora Duo Win + Cosmic AI Victory + অ্যাড/ক্রসহেয়ার-মুক্ত ২১.৯৯সে রেকর্ডিং)
 * **আইকন ও ব্যানার**: [icon_512.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/icon/icon_512.png) (512×512 RGBA, `535,241` B, SHA256: `a91bd757c70a680c5604dcbd75e0383a90154f286403dea829a32559642a7f3e`) ও [feature_graphic_1024x500.png](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/feature_graphic/feature_graphic_1024x500.png) (1024×500 RGB, `754,922` B, SHA256: `162515909e165a6130a1a8b41aff35e4670a4bb73b533fc454943aba501dddc7`)
 * **ভিডিও ট্রেইলার**:
-  - [tic_tac_toe_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/videos/tic_tac_toe_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,452,251` B, `assets/audio/observatory_loop.mp3` + `game_start/move_x/move_o/round_win/match_win/hint_reveal` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
-  - [tic_tac_toe_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/videos/tic_tac_toe_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,366,125` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
+  - [tic_tac_toe_trailer_portrait_9x16.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/videos/tic_tac_toe_trailer_portrait_9x16.mp4) (1080×1920 Full HD H.264/AAC, 17.50s, `1,346,968` B, `assets/audio/observatory_loop.mp3` + `game_start/move_x/move_o/round_win/match_win/hint_reveal` অরিজিনাল অডিও + গুগল প্লে এন্ডকার্ড)
+  - [tic_tac_toe_trailer_landscape_16x9.mp4](file:///Users/shuvo/souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/videos/tic_tac_toe_trailer_landscape_16x9.mp4) (1920×1080 Full HD H.264/AAC, 17.50s, `1,328,256` B, ল্যান্ডস্কেপ ১৬:৯ প্রোমো)
 
 ---
 
