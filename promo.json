@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-23",
   "publisher": "Childhood Technology Ltd",
   "games": [
@@ -82,6 +82,36 @@
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.spaceshooter",
       "accentHex": "#448AFF",
       "weight": 15
+    },
+    {
+      "id": "com.childhood.amazeroll",
+      "title": "Amaze Roll: Paint Maze Puzzle",
+      "shortTitle": "Amaze Roll",
+      "hook": "Roll & paint every tile in colorful mazes!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.amazeroll",
+      "accentHex": "#FF4081",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.helix",
+      "title": "Helix Drop: Spiral Ball Jump",
+      "shortTitle": "Helix Drop",
+      "hook": "Smash through neon spiral towers!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.helix",
+      "accentHex": "#00E5FF",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.tictactoe",
+      "title": "Tic Tac Toe: 2 Player XO Grid",
+      "shortTitle": "Tic Tac Toe",
+      "hook": "2-player glow XO & smart AI puzzles!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.tictactoe",
+      "accentHex": "#7C4DFF",
+      "weight": 16
     }
   ]
 }
