@@ -1,8 +1,18 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-23",
   "publisher": "Childhood Technology Ltd",
   "games": [
+    {
+      "id": "com.childhood.carvetheshape",
+      "title": "Carve the Shape: Wood Carving",
+      "shortTitle": "Carve the Shape",
+      "hook": "Carve, sand & polish 3D wood art!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.carvetheshape",
+      "accentHex": "#FFB300",
+      "weight": 30
+    },
     {
       "id": "com.childhood.city",
       "title": "City Hole: Black Hole Arcade",
@@ -52,6 +62,16 @@
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dogescape",
       "accentHex": "#AB47BC",
       "weight": 20
+    },
+    {
+      "id": "com.childhood.pocketpinballexpedition",
+      "title": "Pocket Pinball: Arcade Classic",
+      "shortTitle": "Pocket Pinball",
+      "hook": "Classic retro flippers & star tables!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.pocketpinballexpedition",
+      "accentHex": "#29B6F6",
+      "weight": 18
     },
     {
       "id": "com.childhood.spaceshooter",
