@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-23",
   "publisher": "Childhood Technology Ltd",
   "games": [
@@ -111,6 +111,26 @@
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/icon/icon_512.png",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.tictactoe",
       "accentHex": "#7C4DFF",
+      "weight": 16
+    },
+    {
+      "id": "com.childhood.swat",
+      "title": "SWAT: Bug & Insect Tap Arcade",
+      "shortTitle": "SWAT Arcade",
+      "hook": "Tap insects, chain combos & build colonies!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/SWAT/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.swat",
+      "accentHex": "#76FF03",
+      "weight": 16
+    },
+    {
+      "id": "com.childhood.nightmarketminute",
+      "title": "Night Market: Street Food Cook",
+      "shortTitle": "Night Market",
+      "hook": "Cook sizzling street food in 60s rushes!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.nightmarketminute",
+      "accentHex": "#FF9100",
       "weight": 16
     }
   ]
