@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "publisher": "Childhood Technology Ltd",
+  "games": [
+    {
+      "id": "com.childhood.city",
+      "title": "City Hole: Black Hole Arcade",
+      "shortTitle": "City Hole 3D",
+      "hook": "Swallow skyscrapers & rival holes!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/City-Hole/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.city",
+      "accentHex": "#00E676",
+      "weight": 30
+    },
+    {
+      "id": "com.childhood.titanworm",
+      "title": "Titan Worm: Monster Sand Hunt",
+      "shortTitle": "Titan Worm",
+      "hook": "Burst from desert sands in 100 hunts!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.titanworm",
+      "accentHex": "#FF6D00",
+      "weight": 25
+    },
+    {
+      "id": "com.childhood.smash",
+      "title": "Can Smash: Hit & Knockdown 3D",
+      "shortTitle": "Can Smash 3D",
+      "hook": "Blast carnival tin pyramids & crates!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Can-Smash/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.smash",
+      "accentHex": "#FFD600",
+      "weight": 25
+    },
+    {
+      "id": "com.childhood.knife",
+      "title": "Knife: ASMR Food Slicing",
+      "shortTitle": "Knife ASMR",
+      "hook": "Hyper-satisfying 3D food chopping!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.knife",
+      "accentHex": "#00E5FF",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.dogescape",
+      "title": "Dog Escape: Sneak Past Guards",
+      "shortTitle": "Dog Escape",
+      "hook": "Dodge guards & rescue trapped pups!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dogescape",
+      "accentHex": "#AB47BC",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.spaceshooter",
+      "title": "Space Shooter: Galaxy Patrol",
+      "shortTitle": "Space Shooter",
+      "hook": "180 neon galaxy stages & boss fights!",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Space-Shooter/icon/icon_512.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.spaceshooter",
+      "accentHex": "#448AFF",
+      "weight": 15
+    }
+  ]
+}
