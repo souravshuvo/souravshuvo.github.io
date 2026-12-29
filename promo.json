@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-23",
+  "version": 5,
+  "updatedAt": "2026-12-30",
   "publisher": "Childhood Technology Ltd",
   "games": [
     {
@@ -8,130 +8,540 @@
       "title": "Carve the Shape: Wood Carving",
       "shortTitle": "Carve the Shape",
       "hook": "Carve, sand & polish 3D wood art!",
+      "category": "cozy",
+      "badge": "ASMR",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/raw_captures/01_workshop_offer.png",
+        "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/raw_captures/02_collection.png",
+        "https://souravshuvo.github.io/game_store_assets/Carve-the-Shape/raw_captures/03_tools_upgrades.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.carvetheshape",
       "accentHex": "#FFB300",
-      "weight": 30
+      "weight": 32
     },
     {
       "id": "com.childhood.city",
       "title": "City Hole: Black Hole Arcade",
       "shortTitle": "City Hole 3D",
       "hook": "Swallow skyscrapers & rival holes!",
+      "category": "arcade",
+      "badge": "HOT",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/City-Hole/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/City-Hole/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/City-Hole/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/City-Hole/raw_captures/02_intro_arena.png",
+        "https://souravshuvo.github.io/game_store_assets/City-Hole/raw_captures/03_eating_props.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.city",
       "accentHex": "#00E676",
-      "weight": 30
-    },
-    {
-      "id": "com.childhood.titanworm",
-      "title": "Titan Worm: Monster Sand Hunt",
-      "shortTitle": "Titan Worm",
-      "hook": "Burst from desert sands in 100 hunts!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.titanworm",
-      "accentHex": "#FF6D00",
-      "weight": 25
+      "weight": 32
     },
     {
       "id": "com.childhood.smash",
       "title": "Can Smash: Hit & Knockdown 3D",
       "shortTitle": "Can Smash 3D",
       "hook": "Blast carnival tin pyramids & crates!",
+      "category": "arcade",
+      "badge": "3D",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Can-Smash/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Can-Smash/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Can-Smash/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Can-Smash/raw_captures/02_shop.png",
+        "https://souravshuvo.github.io/game_store_assets/Can-Smash/raw_captures/03_leaderboard.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.smash",
       "accentHex": "#FFD600",
-      "weight": 25
+      "weight": 30
     },
     {
       "id": "com.childhood.knife",
       "title": "Knife: ASMR Food Slicing",
       "shortTitle": "Knife ASMR",
       "hook": "Hyper-satisfying 3D food chopping!",
+      "category": "cozy",
+      "badge": "ASMR",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/raw_captures/01_start_kitchen_hub.png",
+        "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/raw_captures/02_shop_knives.png",
+        "https://souravshuvo.github.io/game_store_assets/Knife-Hit-Master/raw_captures/04_daily_chef_missions.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.knife",
       "accentHex": "#00E5FF",
-      "weight": 20
-    },
-    {
-      "id": "com.childhood.dogescape",
-      "title": "Dog Escape: Sneak Past Guards",
-      "shortTitle": "Dog Escape",
-      "hook": "Dodge guards & rescue trapped pups!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dogescape",
-      "accentHex": "#AB47BC",
-      "weight": 20
-    },
-    {
-      "id": "com.childhood.pocketpinballexpedition",
-      "title": "Pocket Pinball: Arcade Classic",
-      "shortTitle": "Pocket Pinball",
-      "hook": "Classic retro flippers & star tables!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.pocketpinballexpedition",
-      "accentHex": "#29B6F6",
-      "weight": 18
-    },
-    {
-      "id": "com.childhood.spaceshooter",
-      "title": "Space Shooter: Galaxy Patrol",
-      "shortTitle": "Space Shooter",
-      "hook": "180 neon galaxy stages & boss fights!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Space-Shooter/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.spaceshooter",
-      "accentHex": "#448AFF",
-      "weight": 15
+      "weight": 28
     },
     {
       "id": "com.childhood.amazeroll",
       "title": "Amaze Roll: Paint Maze Puzzle",
       "shortTitle": "Amaze Roll",
       "hook": "Roll & paint every tile in colorful mazes!",
+      "category": "puzzle",
+      "badge": "TOP",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/raw_captures/02_level1_start.png",
+        "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/raw_captures/03_level1_mid_paint.png",
+        "https://souravshuvo.github.io/game_store_assets/Amaze-Roll/raw_captures/04_level1_victory.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.amazeroll",
       "accentHex": "#FF4081",
-      "weight": 18
+      "weight": 28
     },
     {
       "id": "com.childhood.helix",
       "title": "Helix Drop: Spiral Ball Jump",
       "shortTitle": "Helix Drop",
       "hook": "Smash through neon spiral towers!",
+      "category": "arcade",
+      "badge": "HOT",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/raw_captures/01_main_menu_helix.png",
+        "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/raw_captures/02_skins_basic_shop.png",
+        "https://souravshuvo.github.io/game_store_assets/Helix-Jump-Spiral/raw_captures/03_skins_epic_balls.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.helix",
       "accentHex": "#00E5FF",
-      "weight": 18
+      "weight": 26
     },
     {
-      "id": "com.childhood.tictactoe",
-      "title": "Tic Tac Toe: 2 Player XO Grid",
-      "shortTitle": "Tic Tac Toe",
-      "hook": "2-player glow XO & smart AI puzzles!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.tictactoe",
-      "accentHex": "#7C4DFF",
-      "weight": 16
+      "id": "com.childhood.titanworm",
+      "title": "Titan Worm: Monster Sand Hunt",
+      "shortTitle": "Titan Worm",
+      "hook": "Burst from desert sands in 100 hunts!",
+      "category": "3d_action",
+      "badge": "3D",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/raw_captures/01_black_monster_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/raw_captures/02_desert_surface_breach.png",
+        "https://souravshuvo.github.io/game_store_assets/Titan-Worm-Arcade/raw_captures/03_helicopter_airstrike.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.titanworm",
+      "accentHex": "#FF6D00",
+      "weight": 26
     },
     {
-      "id": "com.childhood.swat",
-      "title": "SWAT: Bug & Insect Tap Arcade",
-      "shortTitle": "SWAT Arcade",
-      "hook": "Tap insects, chain combos & build colonies!",
-      "iconUrl": "https://souravshuvo.github.io/game_store_assets/SWAT/icon/icon_512.png",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.swat",
-      "accentHex": "#76FF03",
-      "weight": 16
+      "id": "com.childhood.dogescape",
+      "title": "Dog Escape: Sneak Past Guards",
+      "shortTitle": "Dog Escape",
+      "hook": "Dodge guards & rescue trapped pups!",
+      "category": "arcade",
+      "badge": "TOP",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/raw_captures/01_stealth_box_hallway.png",
+        "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/raw_captures/02_living_room_sneak.png",
+        "https://souravshuvo.github.io/game_store_assets/Dog-Escape-Run/raw_captures/03_cardboard_avalanche.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dogescape",
+      "accentHex": "#AB47BC",
+      "weight": 25
     },
     {
       "id": "com.childhood.nightmarketminute",
       "title": "Night Market: Street Food Cook",
       "shortTitle": "Night Market",
       "hook": "Cook sizzling street food in 60s rushes!",
+      "category": "cozy",
+      "badge": "HOT",
       "iconUrl": "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/raw_captures/02_upgrades.png",
+        "https://souravshuvo.github.io/game_store_assets/Night-Market-Minute/raw_captures/03_treasures_spin.png"
+      ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.nightmarketminute",
       "accentHex": "#FF9100",
-      "weight": 16
+      "weight": 25
+    },
+    {
+      "id": "com.childhood.spaceshooter",
+      "title": "Space Shooter: Galaxy Patrol",
+      "shortTitle": "Space Shooter",
+      "hook": "180 neon galaxy stages & boss fights!",
+      "category": "3d_action",
+      "badge": "ACTION",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Space-Shooter/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Space-Shooter/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Space-Shooter/raw_captures/01_home_space_shooter.png",
+        "https://souravshuvo.github.io/game_store_assets/Space-Shooter/raw_captures/02_campaign_sectors.png",
+        "https://souravshuvo.github.io/game_store_assets/Space-Shooter/raw_captures/03_hangar_upgrades.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.spaceshooter",
+      "accentHex": "#448AFF",
+      "weight": 24
+    },
+    {
+      "id": "com.childhood.pocketpinballexpedition",
+      "title": "Pocket Pinball: Arcade Classic",
+      "shortTitle": "Pocket Pinball",
+      "hook": "Classic retro flippers & star tables!",
+      "category": "arcade",
+      "badge": "RETRO",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/raw_captures/01_hub_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/raw_captures/02_chapters.png",
+        "https://souravshuvo.github.io/game_store_assets/Pocket-Pinball-Expedition/raw_captures/03_shop.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.pocketpinballexpedition",
+      "accentHex": "#29B6F6",
+      "weight": 24
+    },
+    {
+      "id": "com.childhood.tictactoe",
+      "title": "Tic Tac Toe: 2 Player XO Grid",
+      "shortTitle": "Tic Tac Toe",
+      "hook": "2-player glow XO & smart AI puzzles!",
+      "category": "board",
+      "badge": "2P",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/raw_captures/01_home_tic_tac_toe.png",
+        "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/raw_captures/02_adventure_map.png",
+        "https://souravshuvo.github.io/game_store_assets/Tic-Tac-Toe/raw_captures/03_guardian_boss.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.tictactoe",
+      "accentHex": "#7C4DFF",
+      "weight": 22
+    },
+    {
+      "id": "com.childhood.swat",
+      "title": "SWAT: Bug & Insect Tap Arcade",
+      "shortTitle": "SWAT Arcade",
+      "hook": "Tap insects, chain combos & build colonies!",
+      "category": "arcade",
+      "badge": "HOT",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/SWAT/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/SWAT/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/SWAT/raw_captures/01_home_swat.png",
+        "https://souravshuvo.github.io/game_store_assets/SWAT/raw_captures/03_field_guide.png",
+        "https://souravshuvo.github.io/game_store_assets/SWAT/raw_captures/04_levels_journey.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.swat",
+      "accentHex": "#76FF03",
+      "weight": 22
+    },
+    {
+      "id": "com.childhood.golf",
+      "title": "Sky Putt: 3D Mini Golf Clash",
+      "shortTitle": "Sky Putt 3D",
+      "hook": "Sink trick shots across floating courses!",
+      "category": "3d_action",
+      "badge": "3D",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/raw_captures/01_clubhouse_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/raw_captures/02_100_levels_saga.png",
+        "https://souravshuvo.github.io/game_store_assets/Sky-Putt-Mini-Golf/raw_captures/03_golf_bag_skins.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.golf",
+      "accentHex": "#00E676",
+      "weight": 22
+    },
+    {
+      "id": "com.childhood.run",
+      "title": "Rush & Run: 3D Obstacle Race",
+      "shortTitle": "Rush & Run 3D",
+      "hook": "Sprint, dodge hammers & beat rivals!",
+      "category": "3d_action",
+      "badge": "3D",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Speed-Runner-3D/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Speed-Runner-3D/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Speed-Runner-3D/raw_captures/01_ready_start.png",
+        "https://souravshuvo.github.io/game_store_assets/Speed-Runner-3D/raw_captures/02_sprint_race_action.png",
+        "https://souravshuvo.github.io/game_store_assets/Speed-Runner-3D/raw_captures/03_spinning_hammers_dodge.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.run",
+      "accentHex": "#FF5252",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.savetheking",
+      "title": "Save the King: Match 3 Puzzle",
+      "shortTitle": "Save the King",
+      "hook": "Match gems to rescue the royal castle!",
+      "category": "puzzle",
+      "badge": "MATCH 3",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Save-the-King-Match3/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Save-the-King-Match3/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Save-the-King-Match3/raw_captures/01_royal_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Save-the-King-Match3/raw_captures/02_puzzle_radar_hint.png",
+        "https://souravshuvo.github.io/game_store_assets/Save-the-King-Match3/raw_captures/03_match3_blast_combo.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.savetheking",
+      "accentHex": "#FFD740",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.weatherlabsort",
+      "title": "Color Lab: Water Sort Puzzle",
+      "shortTitle": "Color Lab",
+      "hook": "Pour & sort glowing potions by color!",
+      "category": "puzzle",
+      "badge": "RELAX",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Color-Sort/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Color-Sort/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Color-Sort/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Color-Sort/raw_captures/02_expedition_map.png",
+        "https://souravshuvo.github.io/game_store_assets/Color-Sort/raw_captures/03_lab_shop.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.weatherlabsort",
+      "accentHex": "#40C4FF",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.arrowflow",
+      "title": "Arrow Puzzle: Tap Grid Escape",
+      "shortTitle": "Arrow Flow",
+      "hook": "Clear tangled arrow grids with smart taps!",
+      "category": "puzzle",
+      "badge": "BRAIN",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Arrow-Flow/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Arrow-Flow/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Arrow-Flow/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Arrow-Flow/raw_captures/02_levels.png",
+        "https://souravshuvo.github.io/game_store_assets/Arrow-Flow/raw_captures/03_journey.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.arrowflow",
+      "accentHex": "#18FFFF",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.kettlematch",
+      "title": "Kettle Match: Triple Tile Sort",
+      "shortTitle": "Kettle Match",
+      "hook": "Match 3 cozy kitchen tiles to clear boards!",
+      "category": "puzzle",
+      "badge": "COZY",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Kettle-Match/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Kettle-Match/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Kettle-Match/raw_captures/01_home_kitchen.png",
+        "https://souravshuvo.github.io/game_store_assets/Kettle-Match/raw_captures/02_practice_board.png",
+        "https://souravshuvo.github.io/game_store_assets/Kettle-Match/raw_captures/03_level1_gameplay.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.kettlematch",
+      "accentHex": "#FFAB40",
+      "weight": 20
+    },
+    {
+      "id": "com.childhood.boltbalance",
+      "title": "Screw Grove: Nut & Bolt Puzzle",
+      "shortTitle": "Screw Grove",
+      "hook": "Unscrew bolts & balance wooden planks!",
+      "category": "puzzle",
+      "badge": "PHYSICS",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Bolt-and-Balance/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Bolt-and-Balance/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Bolt-and-Balance/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Bolt-and-Balance/raw_captures/02_shop_tools.png",
+        "https://souravshuvo.github.io/game_store_assets/Bolt-and-Balance/raw_captures/03_skins_collection.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.boltbalance",
+      "accentHex": "#FFB74D",
+      "weight": 19
+    },
+    {
+      "id": "com.childhood.cablegarden",
+      "title": "Cable Garden: Untangle Puzzle",
+      "shortTitle": "Cable Garden",
+      "hook": "Untangle glowing lights in cozy gardens!",
+      "category": "puzzle",
+      "badge": "COZY",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Cable-Garden/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Cable-Garden/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Cable-Garden/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Cable-Garden/raw_captures/02_relics_market.png",
+        "https://souravshuvo.github.io/game_store_assets/Cable-Garden/raw_captures/03_market_rewards.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.cablegarden",
+      "accentHex": "#69F0AE",
+      "weight": 19
+    },
+    {
+      "id": "com.childhood.dewbubble",
+      "title": "Dew Garden: Bubble Pop Shooter",
+      "shortTitle": "Dew Garden",
+      "hook": "Aim, pop & bloom a glowing bubble garden!",
+      "category": "puzzle",
+      "badge": "RELAX",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Dew-Bubble-Garden/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Dew-Bubble-Garden/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Dew-Bubble-Garden/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Dew-Bubble-Garden/raw_captures/02_adventure_map.png",
+        "https://souravshuvo.github.io/game_store_assets/Dew-Bubble-Garden/raw_captures/03_guardian_stage.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dewbubble",
+      "accentHex": "#64FFDA",
+      "weight": 19
+    },
+    {
+      "id": "com.childhood.dotsandboxes",
+      "title": "Dots & Boxes: Classic 2 Player",
+      "shortTitle": "Dots & Boxes",
+      "hook": "Outsmart AI or friends on classic grids!",
+      "category": "board",
+      "badge": "2P",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Dots-and-Boxes/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Dots-and-Boxes/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Dots-and-Boxes/raw_captures/01_home_paper_trails.png",
+        "https://souravshuvo.github.io/game_store_assets/Dots-and-Boxes/raw_captures/02_guided_practice.png",
+        "https://souravshuvo.github.io/game_store_assets/Dots-and-Boxes/raw_captures/03_trail_double_capture.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.dotsandboxes",
+      "accentHex": "#FF6E40",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.sudoku",
+      "title": "Sudoku Lantern: Number Puzzles",
+      "shortTitle": "Sudoku Lantern",
+      "hook": "Calm 3D ceramic tiles & daily number puzzles!",
+      "category": "board",
+      "badge": "CLASSIC",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Sudoku-Lantern/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Sudoku-Lantern/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Sudoku-Lantern/raw_captures/01_home_sudoku.png",
+        "https://souravshuvo.github.io/game_store_assets/Sudoku-Lantern/raw_captures/02_lantern_trail.png",
+        "https://souravshuvo.github.io/game_store_assets/Sudoku-Lantern/raw_captures/03_treasury_spin.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.sudoku",
+      "accentHex": "#FFD54F",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.wordtrailexpedition",
+      "title": "Word Trail: Word Search Puzzle",
+      "shortTitle": "Word Trail",
+      "hook": "Swipe scenic word trails & collect relics!",
+      "category": "puzzle",
+      "badge": "WORDS",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Word-Trail-Expedition/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Word-Trail-Expedition/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Word-Trail-Expedition/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Word-Trail-Expedition/raw_captures/02_adventure_map.png",
+        "https://souravshuvo.github.io/game_store_assets/Word-Trail-Expedition/raw_captures/03_treasury_shop.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.wordtrailexpedition",
+      "accentHex": "#80CBC4",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.objectfinder",
+      "title": "Object Finder: Hidden Objects",
+      "shortTitle": "Object Finder",
+      "hook": "Spot hidden treasures in 120 cozy rooms!",
+      "category": "puzzle",
+      "badge": "SEEK",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Object-Finder/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Object-Finder/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Object-Finder/raw_captures/01_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Object-Finder/raw_captures/02_shop.png",
+        "https://souravshuvo.github.io/game_store_assets/Object-Finder/raw_captures/03_achievements.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.objectfinder",
+      "accentHex": "#CE93D8",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.cream",
+      "title": "Swirl Studio: Ice Cream Maker",
+      "shortTitle": "Swirl Studio",
+      "hook": "Chop fruit, swirl cream & serve sweet cones!",
+      "category": "cozy",
+      "badge": "SWEET",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/raw_captures/01_order_home.png",
+        "https://souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/raw_captures/02_pick_ingredients.png",
+        "https://souravshuvo.github.io/game_store_assets/Swirl-Studio-Ice-Cream/raw_captures/03_chopping_board.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.cream",
+      "accentHex": "#FF80AB",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.emoji",
+      "title": "Emoji Link: Match & Merge Pair",
+      "shortTitle": "Emoji Link",
+      "hook": "Connect & merge 3D emoji pairs fast!",
+      "category": "puzzle",
+      "badge": "FUN",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/raw_captures/01_emoji_match_connect.png",
+        "https://souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/raw_captures/02_level_complete_celebration.png",
+        "https://souravshuvo.github.io/game_store_assets/Emoji-Merge-Link/raw_captures/03_multi_pair_link_l4.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.emoji",
+      "accentHex": "#FFEE58",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.bike",
+      "title": "Bike: Highway Traffic Racer 3D",
+      "shortTitle": "Bike Racer 3D",
+      "hook": "Weave through highway traffic at full throttle!",
+      "category": "3d_action",
+      "badge": "RACE",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/raw_captures/01_showroom_hub.png",
+        "https://souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/raw_captures/02_garage_tuning.png",
+        "https://souravshuvo.github.io/game_store_assets/Bike-Traffic-Racer/raw_captures/03_mission_map.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.bike",
+      "accentHex": "#FF3D00",
+      "weight": 18
+    },
+    {
+      "id": "com.childhood.minigames",
+      "title": "Mini Games: 11-in-1 Arcade Hub",
+      "shortTitle": "11-in-1 Arcade",
+      "hook": "11 quick offline mini-games in one app!",
+      "category": "arcade",
+      "badge": "11-IN-1",
+      "iconUrl": "https://souravshuvo.github.io/game_store_assets/Mini-Games/icon/icon_512.png",
+      "bannerUrl": "https://souravshuvo.github.io/game_store_assets/Mini-Games/feature_graphic/feature_graphic_1024x500.png",
+      "previewUrls": [
+        "https://souravshuvo.github.io/game_store_assets/Mini-Games/raw_captures/01_home_arcade.png",
+        "https://souravshuvo.github.io/game_store_assets/Mini-Games/raw_captures/02_memory_spark.png",
+        "https://souravshuvo.github.io/game_store_assets/Mini-Games/raw_captures/03_orbit_haul.png"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.childhood.minigames",
+      "accentHex": "#B388FF",
+      "weight": 18
     }
   ]
 }
